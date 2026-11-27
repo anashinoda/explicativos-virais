@@ -80,6 +80,7 @@ Escreva o roteiro completo dividido estritamente nos 5 atos cronometrados:
 *Regras de ouro do texto e das legendas:*
 - Somente o texto da locução falada no roteiro (sem rubricas de palco embutidas no meio das frases), pronto para gravação ou síntese.
 - **Pontuação rigorosa nas legendas:** sempre alinhe os timestamps do Edge-TTS de volta aos tokens pontuados do roteiro (preservando vírgulas, pontos finais, interrogações e dois-pontos) e quebre os blocos de legenda no fim das frases/vírgulas — nunca misturando o fim de uma frase com o início da próxima no mesmo bloco.
+- **Zero texto vazando de balões, cards ou pílulas:** todo texto renderizado dentro de retângulos, balões, pílulas ou botões no Canvas **DEVE** ser medido com `ctx.measureText(texto).width` (usando `maxWidth` / auto-escala de fonte ou largura dinâmica do balão) com **padding lateral mínimo de 32px** de cada lado. Confira sempre nos frames de QA se nenhuma palavra encosta ou escapa da borda do balão.
 
 ### Etapa 4: Storyboard & Código Canvas (Padrão `template.html`)
 Para implementar a animação vetorial:
