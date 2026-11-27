@@ -176,7 +176,9 @@ async function renderSegment(chromeBin, ffmpegBin, htmlPath, dur, fps, workerIdx
 
     const ff = spawn(ffmpegBin, [
       '-y', '-f', 'image2pipe', '-vcodec', 'mjpeg', '-framerate', String(fps), '-i', '-',
-      '-c:v', 'libx264', '-preset', 'fast', '-crf', '18', '-pix_fmt', 'yuv420p', outSeg
+      '-c:v', 'libx264', '-profile:v', 'main', '-level', '4.1', '-preset', 'fast', '-crf', '18',
+      '-pix_fmt', 'yuv420p', '-color_range', 'tv', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709',
+      outSeg
     ], { stdio: ['pipe', 'ignore', 'pipe'] });
     let err = ''; ff.stderr.on('data', (d) => (err += d.toString()));
     const done = new Promise((res, rej) => ff.on('close', (c) => (c === 0 ? res() : rej(new Error(err.slice(-400))))));
