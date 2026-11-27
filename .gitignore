@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+*.b64
+*.wav
+.DS_Store
+Thumbs.db
