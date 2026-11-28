@@ -10,18 +10,18 @@
 <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
 <style>
 *{box-sizing:border-box}
-body{margin:0;padding:20px 16px 40px;font-family:Inter,system-ui,-apple-system,sans-serif;background:#120a24;color:#F5F3FF}
-.screen{position:relative;width:100%;max-width:420px;margin:0 auto;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#1E1135;box-shadow:0 24px 60px rgba(0,0,0,.45);border:1px solid rgba(167,139,250,.28)}
+body{margin:0;padding:20px 16px 40px;font-family:Inter,system-ui,-apple-system,sans-serif;background:#F4F5FB;color:#111827}
+.screen{position:relative;width:100%;max-width:420px;margin:0 auto;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#FEF3D6;box-shadow:0 24px 60px rgba(17,24,39,.18);border:2px solid #111827}
 canvas{display:block;width:100%;height:100%}
-.start-overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:rgba(30,17,53,.42);border:0;cursor:pointer;color:#F5F3FF;transition:opacity .2s}
+.start-overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:rgba(17,24,39,.25);border:0;cursor:pointer;color:#FFFFFF;transition:opacity .2s}
 .start-overlay[hidden]{display:none}
-.play-orb{width:88px;height:88px;border-radius:50%;background:#39FF88;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 0 rgba(57,255,136,.55);animation:pulse 1.9s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(57,255,136,.55)}100%{box-shadow:0 0 0 26px rgba(57,255,136,0)}}
-.card-ui{background:#2A1850;border:1px solid rgba(167,139,250,.28);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:12px}
-.btn-primary{padding:8px 16px;border-radius:12px;font-size:14px;font-weight:800;background:#39FF88;color:#1E1135;border:0;cursor:pointer}
-.btn-sec{padding:8px 14px;border-radius:12px;font-size:14px;font-weight:700;background:transparent;color:#F5F3FF;border:1px solid rgba(167,139,250,.35);cursor:pointer}
-.act-btn{font-size:12px;font-weight:700;padding:7px 4px;border-radius:10px;border:1px solid rgba(167,139,250,.3);background:#35225E;color:#F5F3FF;cursor:pointer}
-.act-btn:hover{background:#7C3AED}
+.play-orb{width:88px;height:88px;border-radius:50%;background:#FBBF49;border:4px solid #111827;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 0 rgba(251,191,73,.65);animation:pulse 1.9s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(251,191,73,.65)}100%{box-shadow:0 0 0 26px rgba(251,191,73,0)}}
+.card-ui{background:#FFFFFF;border:2px solid #111827;border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:12px;box-shadow:4px 4px 0 #111827}
+.btn-primary{padding:8px 16px;border-radius:12px;font-size:14px;font-weight:800;background:#3354EB;color:#FFFFFF;border:2px solid #111827;cursor:pointer}
+.btn-sec{padding:8px 14px;border-radius:12px;font-size:14px;font-weight:700;background:#FFFFFF;color:#111827;border:2px solid #111827;cursor:pointer}
+.act-btn{font-size:12px;font-weight:700;padding:7px 4px;border-radius:10px;border:1.5px solid #111827;background:#E6E8FB;color:#111827;cursor:pointer}
+.act-btn:hover{background:#FBBF49}
 </style>
 </head>
 <body class="antialiased">
@@ -29,19 +29,19 @@ canvas{display:block;width:100%;height:100%}
 <div class="max-w-[460px] mx-auto flex flex-col gap-4">
   <header class="flex items-start justify-between gap-3">
     <div>
-      <div class="text-xs font-bold uppercase tracking-wider" style="color:#A78BFA">@koisasdavidah7 · Episódio 03 · 9:16</div>
-      <h1 class="text-xl font-extrabold leading-tight mt-0.5" style="color:#F5F3FF">Como o Ar-Condicionado Inverter Economiza Até 40% na Conta de Luz</h1>
+      <div class="text-xs font-bold uppercase tracking-wider" style="color:#FA5C4F">@koisasdavidah7 · Episódio 03 · Flat Vector Editorial</div>
+      <h1 class="text-xl font-extrabold leading-tight mt-0.5" style="color:#111827">Como o Ar-Condicionado Inverter Economiza Até 40% na Conta de Luz</h1>
     </div>
-    <span class="shrink-0 text-xs font-bold px-2.5 py-1 rounded-full tabular-nums" style="background:#2A1850;border:1px solid rgba(167,139,250,.35);color:#39FF88">1:24</span>
+    <span class="shrink-0 text-xs font-bold px-2.5 py-1 rounded-full tabular-nums" style="background:#182135;color:#FBBF49">1:24</span>
   </header>
 
   <div class="screen">
-    <canvas id="cv" width="540" height="960" aria-label="Animação vetorial explicando como o ar-condicionado Inverter economiza até 40% de energia"></canvas>
+    <canvas id="cv" width="540" height="960" aria-label="Animação vetorial clara explicando como o ar-condicionado Inverter economiza até 40%"></canvas>
     <button class="start-overlay" id="startBtn" type="button" aria-label="Reproduzir vídeo">
       <span class="play-orb">
-        <svg width="36" height="36" viewBox="0 0 40 40" style="margin-left:5px"><path d="M6 3 L36 20 L6 37 Z" fill="#1E1135" stroke="#1E1135" stroke-width="4" stroke-linejoin="round"/></svg>
+        <svg width="34" height="34" viewBox="0 0 40 40" style="margin-left:5px"><path d="M6 3 L36 20 L6 37 Z" fill="#111827" stroke="#111827" stroke-width="4" stroke-linejoin="round"/></svg>
       </span>
-      <span class="text-sm font-bold px-3.5 py-1 rounded-full" style="background:rgba(30,17,53,.85)">Assistir com locução · 1:24</span>
+      <span class="text-sm font-bold px-3.5 py-1 rounded-full" style="background:#182135">Assistir com locução · 1:24</span>
     </button>
   </div>
 
@@ -49,26 +49,26 @@ canvas{display:block;width:100%;height:100%}
     <div class="flex items-center gap-2">
       <button id="playBtn" type="button" class="btn-primary">Tocar</button>
       <button id="restartBtn" type="button" class="btn-sec">Reiniciar</button>
-      <span id="timeLabel" class="ml-auto text-xs font-mono tabular-nums" style="color:#C4B5FD">0:00 / 1:24</span>
+      <span id="timeLabel" class="ml-auto text-xs font-mono tabular-nums" style="color:#475569">0:00 / 1:24</span>
     </div>
 
-    <input id="seek" type="range" min="0" max="1000" value="0" class="w-full cursor-pointer" style="accent-color:#39FF88" aria-label="Linha do tempo">
+    <input id="seek" type="range" min="0" max="1000" value="0" class="w-full cursor-pointer" style="accent-color:#3354EB" aria-label="Linha do tempo">
 
-    <div class="flex flex-wrap items-center justify-between gap-2 text-xs" style="color:#C4B5FD">
+    <div class="flex flex-wrap items-center justify-between gap-2 text-xs" style="color:#475569">
       <div class="flex items-center gap-3">
         <label class="flex items-center gap-1.5 cursor-pointer">
-          <input id="sfxOn" type="checkbox" checked style="accent-color:#39FF88"> SFX
+          <input id="sfxOn" type="checkbox" checked style="accent-color:#3354EB"> SFX
         </label>
         <label class="flex items-center gap-1.5 cursor-pointer">
-          <input id="capOn" type="checkbox" checked style="accent-color:#39FF88"> Legendas
+          <input id="capOn" type="checkbox" checked style="accent-color:#3354EB"> Legendas
         </label>
       </div>
       <label class="flex items-center gap-1.5">
-        Vol <input id="vol" type="range" min="0" max="100" value="100" class="w-20" style="accent-color:#39FF88">
+        Vol <input id="vol" type="range" min="0" max="100" value="100" class="w-20" style="accent-color:#3354EB">
       </label>
     </div>
 
-    <div class="grid grid-cols-5 gap-1.5 pt-2" style="border-top:1px solid rgba(167,139,250,.22)">
+    <div class="grid grid-cols-5 gap-1.5 pt-2" style="border-top:1.5px solid #E2E8F0">
       <button data-act="0" class="act-btn">Ato 1</button>
       <button data-act="1" class="act-btn">Ato 2</button>
       <button data-act="2" class="act-btn">Ato 3</button>
@@ -83,20 +83,26 @@ const AUDIO_B64 = "//NkxAAAAANIAAAAAKkCoMNyCHESSIcYPIExu/mzIRFTRkz/5o2ZG///FkmTQ
 const WORDS = [{"w": "Deixar", "s": 0.092, "e": 0.474}, {"w": "um", "s": 0.484, "e": 0.569}, {"w": "ar-condicionado", "s": 0.58, "e": 1.141}, {"w": "ligado", "s": 1.152, "e": 1.512}, {"w": "sem", "s": 1.522, "e": 1.703}, {"w": "parar", "s": 1.713, "e": 1.946}, {"w": "pode", "s": 1.957, "e": 2.158}, {"w": "gastar", "s": 2.169, "e": 2.476}, {"w": "até", "s": 2.486, "e": 2.645}, {"w": "quarenta", "s": 2.656, "e": 3.016}, {"w": "por", "s": 3.027, "e": 3.154}, {"w": "cento", "s": 3.164, "e": 3.44}, {"w": "menos", "s": 3.45, "e": 3.736}, {"w": "luz", "s": 3.747, "e": 3.927}, {"w": "do", "s": 3.938, "e": 4.054}, {"w": "que", "s": 4.065, "e": 4.15}, {"w": "um", "s": 4.16, "e": 4.255}, {"w": "aparelho", "s": 4.266, "e": 4.637}, {"w": "que", "s": 4.647, "e": 4.743}, {"w": "desliga", "s": 4.753, "e": 5.071}, {"w": "sozinho?", "s": 5.082, "e": 5.611}, {"w": "Parece", "s": 6.335, "e": 6.716}, {"w": "impossível,", "s": 6.727, "e": 7.246}, {"w": "mas", "s": 7.479, "e": 7.574}, {"w": "a", "s": 7.585, "e": 7.712}, {"w": "física", "s": 7.722, "e": 8.072}, {"w": "explica", "s": 8.083, "e": 8.422}, {"w": "exatamente", "s": 8.432, "e": 8.951}, {"w": "por", "s": 8.962, "e": 9.1}, {"w": "quê.", "s": 9.11, "e": 9.343}, {"w": "A", "s": 10.074, "e": 10.148}, {"w": "maioria", "s": 10.159, "e": 10.508}, {"w": "das", "s": 10.519, "e": 10.657}, {"w": "pessoas", "s": 10.667, "e": 11.028}, {"w": "acha", "s": 11.038, "e": 11.377}, {"w": "que", "s": 11.388, "e": 11.462}, {"w": "desligar", "s": 11.472, "e": 11.864}, {"w": "o", "s": 11.875, "e": 11.907}, {"w": "motor", "s": 11.917, "e": 12.172}, {"w": "economiza", "s": 12.182, "e": 12.669}, {"w": "energia.", "s": 12.68, "e": 13.178}, {"w": "É", "s": 13.909, "e": 14.025}, {"w": "assim", "s": 14.036, "e": 14.311}, {"w": "que", "s": 14.322, "e": 14.407}, {"w": "funciona", "s": 14.417, "e": 14.82}, {"w": "o", "s": 14.831, "e": 14.852}, {"w": "ar-condicionado", "s": 14.862, "e": 15.498}, {"w": "comum:", "s": 15.508, "e": 15.816}, {"w": "o", "s": 16.133, "e": 16.176}, {"w": "compressor", "s": 16.186, "e": 16.716}, {"w": "dele", "s": 16.727, "e": 16.917}, {"w": "só", "s": 16.928, "e": 17.097}, {"w": "conhece", "s": 17.108, "e": 17.489}, {"w": "duas", "s": 17.5, "e": 17.775}, {"w": "marchas,", "s": 17.786, "e": 18.22}, {"w": "zero", "s": 18.411, "e": 18.686}, {"w": "ou", "s": 18.697, "e": 18.771}, {"w": "cem", "s": 18.782, "e": 19.015}, {"w": "por", "s": 19.025, "e": 19.153}, {"w": "cento.", "s": 19.163, "e": 19.513}, {"w": "Ele", "s": 20.244, "e": 20.434}, {"w": "liga", "s": 20.445, "e": 20.657}, {"w": "no", "s": 20.667, "e": 20.763}, {"w": "máximo", "s": 20.773, "e": 21.123}, {"w": "até", "s": 21.133, "e": 21.345}, {"w": "gelar", "s": 21.356, "e": 21.621}, {"w": "o", "s": 21.631, "e": 21.674}, {"w": "quarto,", "s": 21.684, "e": 22.044}, {"w": "desliga", "s": 22.246, "e": 22.659}, {"w": "de", "s": 22.669, "e": 22.775}, {"w": "vez", "s": 22.786, "e": 22.977}, {"w": "e,", "s": 22.987, "e": 23.083}, {"w": "minutos", "s": 23.294, "e": 23.644}, {"w": "depois,", "s": 23.655, "e": 24.078}, {"w": "quando", "s": 24.248, "e": 24.417}, {"w": "o", "s": 24.428, "e": 24.449}, {"w": "calor", "s": 24.46, "e": 24.788}, {"w": "volta,", "s": 24.799, "e": 25.116}, {"w": "precisa", "s": 25.339, "e": 25.678}, {"w": "dar", "s": 25.689, "e": 25.816}, {"w": "uma", "s": 25.826, "e": 25.953}, {"w": "nova", "s": 25.964, "e": 26.208}, {"w": "arrancada", "s": 26.218, "e": 26.61}, {"w": "brusca", "s": 26.621, "e": 26.949}, {"w": "puxando", "s": 26.96, "e": 27.267}, {"w": "um", "s": 27.278, "e": 27.341}, {"w": "pico", "s": 27.352, "e": 27.606}, {"w": "alto", "s": 27.617, "e": 27.86}, {"w": "de", "s": 27.871, "e": 27.934}, {"w": "eletricidade", "s": 27.945, "e": 28.57}, {"w": "toda", "s": 28.581, "e": 28.835}, {"w": "vez.", "s": 28.845, "e": 29.184}, {"w": "Já", "s": 29.915, "e": 30.106}, {"w": "no", "s": 30.117, "e": 30.18}, {"w": "modelo", "s": 30.191, "e": 30.466}, {"w": "Inverter,", "s": 30.477, "e": 30.943}, {"w": "uma", "s": 31.218, "e": 31.377}, {"w": "placa", "s": 31.388, "e": 31.674}, {"w": "eletrônica", "s": 31.684, "e": 32.14}, {"w": "controla", "s": 32.15, "e": 32.532}, {"w": "a", "s": 32.542, "e": 32.564}, {"w": "velocidade", "s": 32.574, "e": 33.104}, {"w": "do", "s": 33.114, "e": 33.189}, {"w": "compressor", "s": 33.199, "e": 33.655}, {"w": "de", "s": 33.665, "e": 33.761}, {"w": "forma", "s": 33.771, "e": 34.057}, {"w": "contínua.", "s": 34.068, "e": 34.629}, {"w": "Quando", "s": 35.36, "e": 35.604}, {"w": "o", "s": 35.614, "e": 35.646}, {"w": "ambiente", "s": 35.657, "e": 36.038}, {"w": "atinge", "s": 36.049, "e": 36.345}, {"w": "a", "s": 36.356, "e": 36.388}, {"w": "temperatura", "s": 36.398, "e": 36.896}, {"w": "certa,", "s": 36.907, "e": 37.288}, {"w": "o", "s": 37.511, "e": 37.564}, {"w": "motor", "s": 37.574, "e": 37.956}, {"w": "não", "s": 37.966, "e": 38.157}, {"w": "para:", "s": 38.167, "e": 38.379}, {"w": "ele", "s": 38.623, "e": 38.75}, {"w": "simplesmente", "s": 38.761, "e": 39.375}, {"w": "reduz", "s": 39.386, "e": 39.629}, {"w": "a", "s": 39.64, "e": 39.725}, {"w": "rotação", "s": 39.735, "e": 40.201}, {"w": "para", "s": 40.212, "e": 40.35}, {"w": "uma", "s": 40.36, "e": 40.477}, {"w": "marcha", "s": 40.487, "e": 40.773}, {"w": "lenta", "s": 40.784, "e": 41.017}, {"w": "silenciosa,", "s": 41.028, "e": 41.642}, {"w": "usando", "s": 41.917, "e": 42.267}, {"w": "só", "s": 42.278, "e": 42.436}, {"w": "a", "s": 42.447, "e": 42.479}, {"w": "força", "s": 42.489, "e": 42.807}, {"w": "mínima", "s": 42.818, "e": 43.136}, {"w": "para", "s": 43.146, "e": 43.284}, {"w": "manter", "s": 43.294, "e": 43.602}, {"w": "o", "s": 43.612, "e": 43.655}, {"w": "clima", "s": 43.665, "e": 43.888}, {"w": "estável.", "s": 43.898, "e": 44.322}, {"w": "Pense", "s": 45.053, "e": 45.36}, {"w": "num", "s": 45.371, "e": 45.498}, {"w": "carro:", "s": 45.508, "e": 45.805}, {"w": "manter", "s": 46.112, "e": 46.43}, {"w": "velocidade", "s": 46.441, "e": 47.013}, {"w": "constante", "s": 47.023, "e": 47.468}, {"w": "na", "s": 47.479, "e": 47.542}, {"w": "estrada", "s": 47.553, "e": 47.871}, {"w": "gasta", "s": 47.881, "e": 48.157}, {"w": "muito", "s": 48.167, "e": 48.475}, {"w": "menos", "s": 48.485, "e": 48.782}, {"w": "combustível", "s": 48.792, "e": 49.333}, {"w": "do", "s": 49.343, "e": 49.428}, {"w": "que", "s": 49.439, "e": 49.502}, {"w": "acelerar", "s": 49.513, "e": 49.883}, {"w": "com", "s": 49.894, "e": 50.085}, {"w": "tudo", "s": 50.095, "e": 50.328}, {"w": "e", "s": 50.339, "e": 50.371}, {"w": "frear", "s": 50.381, "e": 50.636}, {"w": "a", "s": 50.646, "e": 50.71}, {"w": "cada", "s": 50.72, "e": 50.922}, {"w": "semáforo", "s": 50.932, "e": 51.398}, {"w": "a", "s": 51.409, "e": 51.441}, {"w": "noite", "s": 51.451, "e": 51.748}, {"w": "inteira.", "s": 51.758, "e": 52.129}, {"w": "No", "s": 52.86, "e": 52.998}, {"w": "fim", "s": 53.008, "e": 53.21}, {"w": "do", "s": 53.22, "e": 53.316}, {"w": "mês,", "s": 53.326, "e": 53.655}, {"w": "essa", "s": 53.835, "e": 54.036}, {"w": "estabilidade", "s": 54.047, "e": 54.661}, {"w": "vira", "s": 54.672, "e": 54.873}, {"w": "dinheiro", "s": 54.883, "e": 55.222}, {"w": "no", "s": 55.233, "e": 55.339}, {"w": "bolso.", "s": 55.35, "e": 55.71}, {"w": "Segundo", "s": 56.441, "e": 56.875}, {"w": "comparações", "s": 56.886, "e": 57.383}, {"w": "baseadas", "s": 57.394, "e": 57.903}, {"w": "nos", "s": 57.913, "e": 58.061}, {"w": "testes", "s": 58.072, "e": 58.39}, {"w": "do", "s": 58.4, "e": 58.485}, {"w": "Inmetro,", "s": 58.496, "e": 58.877}, {"w": "um", "s": 59.121, "e": 59.195}, {"w": "Inverter", "s": 59.206, "e": 59.555}, {"w": "usado", "s": 59.566, "e": 59.883}, {"w": "oito", "s": 59.894, "e": 60.148}, {"w": "horas", "s": 60.159, "e": 60.434}, {"w": "por", "s": 60.445, "e": 60.604}, {"w": "dia", "s": 60.614, "e": 60.805}, {"w": "pode", "s": 60.816, "e": 61.006}, {"w": "cortar", "s": 61.017, "e": 61.377}, {"w": "o", "s": 61.388, "e": 61.419}, {"w": "consumo", "s": 61.43, "e": 61.833}, {"w": "em", "s": 61.843, "e": 61.907}, {"w": "até", "s": 61.917, "e": 62.129}, {"w": "quarenta", "s": 62.14, "e": 62.5}, {"w": "por", "s": 62.511, "e": 62.627}, {"w": "cento,", "s": 62.638, "e": 62.955}, {"w": "gerando", "s": 63.242, "e": 63.528}, {"w": "uma", "s": 63.538, "e": 63.612}, {"w": "economia", "s": 63.623, "e": 64.047}, {"w": "de", "s": 64.057, "e": 64.142}, {"w": "quinhentos", "s": 64.153, "e": 64.65}, {"w": "a", "s": 64.661, "e": 64.756}, {"w": "setecentos", "s": 64.767, "e": 65.307}, {"w": "reais", "s": 65.318, "e": 65.604}, {"w": "por", "s": 65.614, "e": 65.763}, {"w": "ano", "s": 65.773, "e": 65.964}, {"w": "num", "s": 65.975, "e": 66.08}, {"w": "aparelho", "s": 66.091, "e": 66.483}, {"w": "de", "s": 66.494, "e": 66.6}, {"w": "doze", "s": 66.61, "e": 66.939}, {"w": "mil", "s": 66.949, "e": 67.119}, {"w": "BTUs,", "s": 67.129, "e": 67.701}, {"w": "além", "s": 67.913, "e": 68.167}, {"w": "de", "s": 68.178, "e": 68.252}, {"w": "gelar", "s": 68.263, "e": 68.559}, {"w": "mais", "s": 68.57, "e": 68.771}, {"w": "rápido", "s": 68.782, "e": 69.142}, {"w": "e", "s": 69.153, "e": 69.184}, {"w": "fazer", "s": 69.195, "e": 69.492}, {"w": "menos", "s": 69.502, "e": 69.799}, {"w": "barulho.", "s": 69.809, "e": 70.244}, {"w": "Mas", "s": 70.975, "e": 71.133}, {"w": "atenção:", "s": 71.144, "e": 71.695}, {"w": "essa", "s": 71.928, "e": 72.066}, {"w": "economia", "s": 72.076, "e": 72.489}, {"w": "só", "s": 72.5, "e": 72.659}, {"w": "brilha", "s": 72.669, "e": 72.903}, {"w": "em", "s": 72.913, "e": 73.008}, {"w": "uso", "s": 73.019, "e": 73.21}, {"w": "contínuo,", "s": 73.22, "e": 73.708}, {"w": "com", "s": 73.972, "e": 74.142}, {"w": "portas", "s": 74.153, "e": 74.46}, {"w": "fechadas,", "s": 74.47, "e": 74.989}, {"w": "filtros", "s": 75.212, "e": 75.583}, {"w": "limpos", "s": 75.593, "e": 75.869}, {"w": "e", "s": 75.879, "e": 75.975}, {"w": "temperatura", "s": 75.985, "e": 76.494}, {"w": "perto", "s": 76.504, "e": 76.79}, {"w": "de", "s": 76.801, "e": 76.886}, {"w": "vinte", "s": 76.896, "e": 77.097}, {"w": "e", "s": 77.108, "e": 77.129}, {"w": "três", "s": 77.14, "e": 77.32}, {"w": "graus.", "s": 77.331, "e": 77.701}, {"w": "Na", "s": 78.432, "e": 78.57}, {"w": "energia", "s": 78.581, "e": 78.941}, {"w": "elétrica,", "s": 78.951, "e": 79.417}, {"w": "o", "s": 79.693, "e": 79.756}, {"w": "que", "s": 79.767, "e": 79.905}, {"w": "pesa", "s": 79.915, "e": 80.222}, {"w": "na", "s": 80.233, "e": 80.318}, {"w": "sua", "s": 80.328, "e": 80.508}, {"w": "fatura", "s": 80.519, "e": 80.847}, {"w": "quase", "s": 80.858, "e": 81.176}, {"w": "nunca", "s": 81.186, "e": 81.483}, {"w": "é", "s": 81.494, "e": 81.525}, {"w": "manter", "s": 81.536, "e": 81.833}, {"w": "o", "s": 81.843, "e": 81.896}, {"w": "ritmo,", "s": 81.907, "e": 82.278}, {"w": "é", "s": 82.532, "e": 82.617}, {"w": "começar", "s": 82.627, "e": 83.061}, {"w": "do", "s": 83.072, "e": 83.189}, {"w": "zero.", "s": 83.199, "e": 83.506}];
 
 const W = 1080, H = 1920, FPS = 30;
+/* Paleta oficial Flat Vector Editorial Claro (@koisasdavidah7 · ref aMD7Sz5Ufvg) */
 const C = {
-  deep: '#1E1135',
-  card: '#2A1850',
-  surface: '#35225E',
-  purple: '#7C3AED',
-  violet: '#A78BFA',
-  lilac: '#C4B5FD',
-  pale: '#F5F3FF',
-  neon: '#39FF88',
-  turq: '#14C8B8',
-  alert: '#FF8C77',
-  danger: '#C0392B',
-  darkRed: '#3B1528',
-  darkGreen: '#14332A'
+  cream: '#FEF3D6',
+  creamSoft: '#FFF7E4',
+  lav: '#E3E7FA',
+  night: '#0E1525',
+  navy: '#182135',
+  ink: '#111827',
+  muted: '#475569',
+  wall: '#EDEAD8',
+  white: '#FFFFFF',
+  blue: '#3354EB',
+  sky: '#60A5FA',
+  coral: '#FA5C4F',
+  yellow: '#FBBF49',
+  gold: '#F5B841',
+  green: '#10C48D',
+  greenDark: '#0A9E71',
+  lilac: '#9187F7',
+  bush: '#0EA47A'
 };
 const FONT = '"Space Grotesk", "Inter", "Liberation Sans", system-ui, -apple-system, sans-serif';
 
@@ -108,26 +114,25 @@ const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const lerp = (a, b, t) => a + (b - a) * t;
 const ease = x => x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
 const easeOut = x => 1 - Math.pow(1 - x, 3);
-const back = x => { const c = 1.45; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const back = x => { const c = 1.4; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
 const P = (t, a, b) => clamp((t - a) / (b - a));
-const bump = (u, c, w) => Math.max(0, 1 - Math.abs(u - c) / w);
 
 let g;
-function rrect(x, y, w, h, r, fill, stroke, sw = 5, al = 1) {
+function rrect(x, y, w, h, r, fill, stroke = null, sw = 5, al = 1) {
   if (w <= 0 || h <= 0 || al <= 0) return;
   g.save(); g.globalAlpha *= al; g.beginPath(); g.roundRect(x, y, w, h, r);
   if (fill) { g.fillStyle = fill; g.fill(); }
-  if (stroke && sw > 0) { g.strokeStyle = stroke; g.lineWidth = sw; g.stroke(); }
+  if (stroke && sw > 0) { g.strokeStyle = stroke; g.lineWidth = sw; g.lineJoin = 'round'; g.stroke(); }
   g.restore();
 }
-function circ(x, y, r, fill, stroke, sw = 4, al = 1) {
+function circ(x, y, r, fill, stroke = null, sw = 5, al = 1) {
   if (r <= 0 || al <= 0) return;
   g.save(); g.globalAlpha *= al; g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2);
   if (fill) { g.fillStyle = fill; g.fill(); }
   if (stroke && sw > 0) { g.strokeStyle = stroke; g.lineWidth = sw; g.stroke(); }
   g.restore();
 }
-function poly(pts, fill, stroke, sw = 5, al = 1) {
+function poly(pts, fill, stroke = null, sw = 5, al = 1) {
   if (al <= 0) return;
   g.save(); g.globalAlpha *= al; g.beginPath();
   pts.forEach((p, i) => i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]));
@@ -136,7 +141,7 @@ function poly(pts, fill, stroke, sw = 5, al = 1) {
   if (stroke && sw > 0) { g.strokeStyle = stroke; g.lineWidth = sw; g.lineJoin = 'round'; g.stroke(); }
   g.restore();
 }
-function ln(x1, y1, x2, y2, col, w, dash, al = 1, off = 0) {
+function ln(x1, y1, x2, y2, col, w = 5, dash = null, al = 1, off = 0) {
   g.save(); g.globalAlpha *= al; g.beginPath(); g.moveTo(x1, y1); g.lineTo(x2, y2);
   g.strokeStyle = col; g.lineWidth = w; g.lineCap = 'round';
   if (dash) { g.setLineDash(dash); g.lineDashOffset = off; }
@@ -162,21 +167,22 @@ function fitTxt(s, x, y, maxW, baseSize, fill, align = 'left', weight = 800, al 
   g.restore();
 }
 
-/* Pílula auto-ajustável com padding lateral mínimo de 38px de cada lado */
-function autoPill(cx, cy, label, bg, border, textCol, fontSize = 28, h = 76, al = 1, maxPillW = 900) {
+/* Pílula editorial limpa com sombra dura opcional e folga garantida >= 36px */
+function flatPill(cx, cy, label, bg, border, textCol, fontSize = 30, h = 76, al = 1, maxPillW = 900, shadow = false) {
   if (al <= 0) return;
   g.save();
   g.font = `800 ${fontSize}px ${FONT}`;
   const tw = g.measureText(label).width;
-  const w = Math.min(maxPillW, Math.max(200, tw + 80));
-  rrect(cx - w / 2, cy - h / 2, w, h, h / 2, bg, border, 4, al);
+  const w = Math.min(maxPillW, Math.max(180, tw + 80));
+  if (shadow) rrect(cx - w / 2 + 7, cy - h / 2 + 7, w, h, h / 2, C.ink, null, 0, al * 0.9);
+  rrect(cx - w / 2, cy - h / 2, w, h, h / 2, bg, border, border ? 5 : 0, al);
   fitTxt(label, cx, cy + fontSize * 0.34, w - 72, fontSize, textCol, 'center', 800, al);
   g.restore();
 }
 
 function reveal(s, x, y, maxW, size, fill, p, align = 'left', weight = 800) {
   if (p <= 0) return;
-  g.save(); g.beginPath(); g.rect(0, y - size * 1.1, W, size * 1.5); g.clip();
+  g.save(); g.beginPath(); g.rect(0, y - size * 1.12, W, size * 1.52); g.clip();
   g.translate(0, (1 - easeOut(p)) * size * 1.15);
   fitTxt(s, x, y, maxW, size, fill, align, weight, 1);
   g.restore();
@@ -185,539 +191,567 @@ function popAt(cx, cy, s, fn) {
   if (s <= 0.001) return;
   g.save(); g.translate(cx, cy); g.scale(s, s); g.translate(-cx, -cy); fn(); g.restore();
 }
-function coin(x, y, r, sym = 'R$', fill = C.neon, al = 1) {
-  circ(x, y, r, fill, C.deep, 4, al);
-  fitTxt(sym, x, y + r * 0.34, r * 1.45, Math.round(r * 0.68), C.deep, 'center', 900, al);
-}
-function boltIcon(cx, cy, s, fill = C.alert) {
-  g.save(); g.translate(cx, cy); g.scale(s, s);
-  poly([[8, -32], [-18, 4], [-2, 4], [-10, 32], [18, -4], [2, -4]], fill, C.deep, 3.5);
-  g.restore();
-}
-function bgFill(u, tint = '#2A1850') {
-  g.fillStyle = C.deep; g.fillRect(0, 0, W, H);
-  for (let i = 0; i < 4; i++) {
-    const r = 280 + i * 170 + ((u * 22) % 170);
-    circ(i % 2 ? 910 : 170, i % 2 ? 470 : 1460, r, null, tint, 3, Math.max(0.06, 0.44 - i * 0.1));
-  }
-  for (let i = 0; i < 12; i++) {
-    const px = ((i * 197 + u * (14 + (i % 4) * 6)) % (W + 80)) - 40;
-    const py = ((i * 313 + Math.sin(u * 0.9 + i) * 35) % H);
-    circ(px, py, 4 + (i % 3) * 2.5, i % 3 === 0 ? C.neon : i % 3 === 1 ? C.turq : C.violet, null, 0, 0.26);
-  }
+
+/* Cabeçalho editorial limpo direto no fundo (estilo ref_hq3.jpg!) */
+function drawEditorialHeader(eyebrow, line1, line2, eyebrowCol, l1Col, l2Col, u) {
+  reveal(eyebrow, 84, 198, 912, 36, eyebrowCol, P(u, 0.08, 0.55), 'left', 800);
+  reveal(line1, 84, 286, 912, 78, l1Col, P(u, 0.22, 0.78), 'left', 900);
+  reveal(line2, 84, 368, 912, 78, l2Col, P(u, 0.45, 1.02), 'left', 900);
 }
 
-/* Split de ar-condicionado vetorial + fluxo de ar gelado */
-function drawSplitUnit(cx, cy, u, tempStr = '23°C', flowCol = C.turq) {
-  const uw = 640, uh = 190;
-  // Corpo principal do split
-  rrect(cx - uw / 2, cy - uh / 2, uw, uh, 36, C.pale, C.violet, 6);
-  // Faixa superior sutil
-  rrect(cx - uw / 2 + 24, cy - uh / 2 + 20, uw - 48, 22, 11, '#DCD4F8', null, 0);
-  // Display digital no canto direito
-  rrect(cx + 120, cy - 30, 152, 62, 16, C.deep, C.turq, 3);
-  fitTxt(tempStr, cx + 196, cy + 12, 128, 34, C.neon, 'center', 900);
-  // LED verde de status
-  circ(cx - 245, cy, 11, C.neon, C.deep, 2.5);
-  fitTxt('INVERTER', cx - 155, cy + 9, 145, 22, C.deep, 'center', 900);
-  // Saída de ar inferior com aleta oscilante
-  const flapY = cy + uh / 2 - 42;
-  rrect(cx - uw / 2 + 38, flapY, uw - 76, 30, 12, C.deep, null, 0);
-  const tilt = Math.sin(u * 2.2) * 5;
-  rrect(cx - uw / 2 + 50, flapY + 9 + tilt * 0.4, uw - 100, 12, 6, C.lilac, null, 0);
-
-  // 4 ondas de ar gelado fluindo para baixo
-  for (let i = 0; i < 4; i++) {
-    const ox = cx - 195 + i * 130;
-    g.save();
-    g.beginPath();
-    const len = 175;
-    for (let s = 0; s <= 24; s++) {
-      const f = s / 24;
-      const wy = cy + uh / 2 + 18 + f * len;
-      const wx = ox + Math.sin(f * 5.2 - u * 5.5 + i * 1.1) * (14 + f * 10);
-      s === 0 ? g.moveTo(wx, wy) : g.lineTo(wx, wy);
-    }
-    g.strokeStyle = flowCol;
-    g.lineWidth = 7;
-    g.lineCap = 'round';
-    g.globalAlpha = 0.78;
-    g.stroke();
-    g.restore();
-
-    // Partícula gelada descendo
-    const pf = ((u * 0.75 + i * 0.27) % 1);
-    const py = cy + uh / 2 + 20 + pf * 190;
-    const px = ox + Math.sin(pf * 5.2 - u * 5.5 + i * 1.1) * 18;
-    circ(px, py, 6, C.pale, flowCol, 2, Math.sin(pf * Math.PI));
-  }
-}
-
-/* Rotor de compressor giratório */
-function drawRotor(cx, cy, r, angle, ringCol, coreCol) {
-  circ(cx, cy, r, C.deep, ringCol, 6);
-  g.save(); g.translate(cx, cy); g.rotate(angle);
-  for (let i = 0; i < 6; i++) {
-    g.rotate(Math.PI / 3);
-    rrect(-8, -r + 14, 16, r - 28, 8, coreCol, null, 0, 0.92);
-  }
-  g.restore();
-  circ(cx, cy, r * 0.28, C.pale, C.deep, 4);
-}
-
-/* Carrinho vetorial limpo para analogia da Cena 3 */
-function drawCar(cx, cy, col, exhaustSpike = false, u = 0) {
-  g.save(); g.translate(cx, cy);
-  if (exhaustSpike) {
-    const fl = 0.6 + Math.sin(u * 26) * 0.4;
-    poly([[-66, 8], [-98 - fl * 18, -4], [-84, 10], [-104 - fl * 14, 20], [-66, 18]], C.alert, null, 0, 0.9);
-  }
-  // Carroceria
-  rrect(-64, -10, 128, 36, 14, col, C.deep, 4);
-  // Teto
-  poly([[-38, -10], [-22, -34], [24, -34], [42, -10]], col, C.deep, 4);
-  // Janela
-  poly([[-28, -13], [-16, -28], [18, -28], [30, -13]], C.deep, null, 0, 0.75);
-  // Rodas
-  circ(-36, 28, 15, C.deep, C.pale, 4);
-  circ(36, 28, 15, C.deep, C.pale, 4);
-  // Farol
-  circ(58, 4, 6, C.pale, null, 0);
-  g.restore();
-}
-
+/* Selo superior discreto idêntico à referência (@koisasdavidah7 em pílula navy) */
 function drawBrand(t) {
-  const ha = P(t, 0.25, 0.9);
-  g.save(); g.globalAlpha = 0.92 * ha;
+  const ha = P(t, 0.15, 0.65);
+  g.save(); g.globalAlpha = ha;
   const label = '@koisasdavidah7';
   g.font = `700 28px ${FONT}`;
-  const bw = g.measureText(label).width + 88;
-  rrect(W / 2 - bw / 2, 46, bw, 58, 29, C.card, C.violet, 2.5);
-  circ(W / 2 - bw / 2 + 32, 75, 8, C.neon);
-  fitTxt(label, W / 2 - bw / 2 + 52, 85, bw - 72, 28, C.pale, 'left', 700);
+  const bw = g.measureText(label).width + 64;
+  rrect(W / 2 - bw / 2, 42, bw, 56, 28, C.navy, null, 0);
+  fitTxt(label, W / 2, 79, bw - 40, 28, C.white, 'center', 700);
   g.restore();
 }
 
-/* ===== CENA 1: GANCHO & PARADOXO (0.00s - 9.71s) ===== */
-function S1(u) {
-  bgFill(u, '#2A1850');
-  reveal('AR INVERTER:', 76, 210, 928, 76, C.pale, P(u, 0.12, 0.8));
-  reveal('LIGADO GASTA MENOS?', 76, 296, 928, 70, C.neon, P(u, 0.45, 1.15));
+/* Nuvem fofa estilo referência */
+function drawCloud(cx, cy, s = 1, fill = C.white, outline = null, sw = 4) {
+  g.save(); g.translate(cx, cy); g.scale(s, s);
+  g.beginPath();
+  g.moveTo(-78, 28);
+  g.arc(-58, 4, 30, Math.PI * 0.5, Math.PI * 1.45);
+  g.arc(-10, -20, 44, Math.PI * 1.05, Math.PI * 1.92);
+  g.arc(46, -4, 34, Math.PI * 1.35, Math.PI * 0.5);
+  g.closePath();
+  g.fillStyle = fill; g.fill();
+  if (outline) { g.strokeStyle = outline; g.lineWidth = sw; g.lineJoin = 'round'; g.stroke(); }
+  g.restore();
+}
 
-  // Split animado central
-  const sp = back(P(u, 0.2, 0.95));
-  const floatY = Math.sin(u * 2.4) * 8;
-  popAt(540, 560, Math.max(0.001, sp), () => {
-    rrect(96, 365, 888, 520, 40, C.card, C.turq, 4.5);
-    drawSplitUnit(540, 505 + floatY, u, '23°C', C.turq);
+/* Sol radiante estilo referência */
+function drawSun(cx, cy, r, u) {
+  g.save(); g.translate(cx, cy);
+  const rot = u * 0.25;
+  for (let i = 0; i < 12; i++) {
+    const a = rot + (i / 12) * Math.PI * 2;
+    ln(Math.cos(a) * (r + 18), Math.sin(a) * (r + 18), Math.cos(a) * (r + 48), Math.sin(a) * (r + 48), C.yellow, 10);
+  }
+  circ(0, 0, r + 10, '#FDE08D', null, 0, 0.7);
+  circ(0, 0, r, C.yellow, null, 0);
+  g.restore();
+}
+
+/* Raiozinho vetorial */
+function boltIcon(cx, cy, s, fill = C.yellow) {
+  g.save(); g.translate(cx, cy); g.scale(s, s);
+  poly([[8, -32], [-18, 4], [-2, 4], [-10, 32], [18, -4], [2, -4]], fill, C.ink, 4);
+  g.restore();
+}
+
+/* Condensadora externa (a "caixinha" do ar do lado de fora, com hélice girando) */
+function drawCondenser(cx, cy, w, h, angle, statusCol, labelTxt = '') {
+  rrect(cx - w / 2, cy - h / 2, w, h, 24, C.white, C.ink, 6);
+  // Grades laterais à direita
+  const gx = cx + w * 0.14;
+  for (let i = 0; i < 5; i++) {
+    ln(gx, cy - h * 0.26 + i * (h * 0.13), cx + w * 0.38, cy - h * 0.26 + i * (h * 0.13), C.ink, 5);
+  }
+  // Círculo da hélice à esquerda
+  const fx = cx - w * 0.16, fr = h * 0.34;
+  circ(fx, cy, fr, statusCol, C.ink, 5);
+  g.save(); g.translate(fx, cy); g.rotate(angle);
+  for (let i = 0; i < 3; i++) {
+    g.rotate((Math.PI * 2) / 3);
+    poly([[0, 0], [-14, -fr * 0.78], [16, -fr * 0.78]], C.white, C.ink, 4);
+  }
+  g.restore();
+  circ(fx, cy, fr * 0.24, C.ink, null, 0);
+  if (labelTxt) {
+    fitTxt(labelTxt, cx + w * 0.26, cy + h * 0.38, w * 0.42, 22, C.ink, 'center', 900);
+  }
+}
+
+/* Split interno minimalista branco com contorno grafite e brisa azul */
+function drawSplitClean(cx, cy, w, h, u, temp = '23°C', flowCol = C.blue, waveLen = 82) {
+  rrect(cx - w / 2, cy - h / 2, w, h, 26, C.white, C.ink, 6);
+  ln(cx - w / 2 + 24, cy - h / 2 + 22, cx + w / 2 - 24, cy - h / 2 + 22, '#CBD5E1', 5);
+  // Display digital limpo
+  rrect(cx + w * 0.16, cy - 22, w * 0.24, 44, 12, C.navy, C.ink, 3);
+  fitTxt(temp, cx + w * 0.28, cy + 10, w * 0.20, 26, C.green, 'center', 900);
+  // LED
+  circ(cx - w * 0.36, cy, 8, C.green, C.ink, 2.5);
+  // Saída inferior
+  rrect(cx - w / 2 + 28, cy + h / 2 - 28, w - 56, 18, 9, C.navy, null, 0);
+
+  // 4 fitas de ar fresco ondulando para baixo
+  for (let i = 0; i < 4; i++) {
+    const ox = cx - w * 0.30 + i * (w * 0.20);
+    g.save();
+    g.beginPath();
+    for (let s = 0; s <= 18; s++) {
+      const f = s / 18;
+      const wy = cy + h / 2 + 14 + f * waveLen;
+      const wx = ox + Math.sin(f * 4.5 - u * 5.2 + i) * 10;
+      s === 0 ? g.moveTo(wx, wy) : g.lineTo(wx, wy);
+    }
+    g.strokeStyle = flowCol; g.lineWidth = 6; g.lineCap = 'round'; g.globalAlpha = 0.85; g.stroke();
+    g.restore();
+  }
+}
+
+/* Carro Flat Vector com contorno grafite (para a analogia da Cena 3B) */
+function drawFlatCar(cx, cy, bodyCol, exhaust = false, u = 0) {
+  g.save(); g.translate(cx, cy);
+  if (exhaust) {
+    const f = 0.7 + Math.sin(u * 26) * 0.3;
+    circ(-86 - f * 12, 14, 14, C.coral, C.ink, 3, 0.9);
+    circ(-112 - f * 18, 8, 10, C.yellow, C.ink, 3, 0.75);
+  }
+  rrect(-68, -10, 136, 40, 16, bodyCol, C.ink, 5);
+  poly([[-40, -10], [-22, -38], [26, -38], [46, -10]], bodyCol, C.ink, 5);
+  poly([[-28, -14], [-16, -31], [20, -31], [32, -14]], '#DBEAFE', C.ink, 3.5);
+  circ(-38, 32, 18, C.navy, C.ink, 5);
+  circ(-38, 32, 7, C.white, null, 0);
+  circ(38, 32, 18, C.navy, C.ink, 5);
+  circ(38, 32, 7, C.white, null, 0);
+  circ(62, 4, 7, C.yellow, C.ink, 3);
+  g.restore();
+}
+
+/* ===== CENA 1: GANCHO COM A CASA SOLAR / CLIMA DO @koisasdavidah7 (0.00s - 9.71s) ===== */
+function S1(u) {
+  // Céu creme quente idêntico à referência
+  g.fillStyle = C.cream; g.fillRect(0, 0, W, H);
+
+  // Sol no topo direito + nuvem flutuando
+  drawSun(915, 360, 74, u);
+  drawCloud(250 + Math.sin(u * 0.5) * 26, 465, 1.15, C.white);
+
+  // Cabeçalho editorial limpo
+  drawEditorialHeader('Parece impossível:', 'Ligado sem parar', 'e gasta menos?', C.coral, C.ink, C.blue, u);
+
+  // Linha tracejada coral sutil de referência (assinatura visual do vídeo referência!)
+  ln(0, 565, W, 565, C.coral, 4, [18, 18], 0.55);
+
+  // Grama verde-esmeralda na base (full-bleed!)
+  g.fillStyle = C.green; g.fillRect(0, 1280, W, H - 1280);
+  ln(0, 1280, W, 1280, C.ink, 6);
+
+  // Arbusto fofo no canto esquerdo da casa (como na ref!)
+  circ(125, 1255, 58, C.bush, C.ink, 5);
+  circ(170, 1268, 44, C.bush, C.ink, 5);
+
+  // A CASA icônica (estilo exato da referência: parede creme-areia, telhado inclinado preto, janela amarela, porta coral)
+  const hp = back(P(u, 0.15, 0.85));
+  popAt(540, 1020, Math.max(0.001, hp), () => {
+    // Corpo da casa com teto inclinado
+    poly([[140, 775], [880, 615], [880, 1280], [140, 1280]], C.wall, C.ink, 6);
+    // Beiral grosso escuro do telhado
+    ln(108, 782, 912, 608, C.ink, 18);
+
+    // Raios tracejados de calor batendo no telhado
+    for (let i = 0; i < 4; i++) {
+      ln(855 - i * 32, 435 + i * 10, 320 + i * 145, 710 - i * 30, C.yellow, 8, [22, 18], 0.85, -u * 70);
+    }
+
+    // Split instalado na parede superior interna/em destaque na casa
+    drawSplitClean(490, 845, 420, 118, u, '23°C', C.blue);
+
+    // Janela amarela com grades (assinatura da casa!)
+    rrect(220, 1025, 196, 150, 18, C.yellow, C.ink, 6);
+    ln(318, 1025, 318, 1175, C.ink, 5);
+    ln(220, 1100, 416, 1100, C.ink, 5);
+
+    // Porta coral (assinatura da casa!)
+    rrect(645, 1010, 146, 270, [22, 22, 0, 0], C.coral, C.ink, 6);
+    circ(762, 1152, 10, C.yellow, C.ink, 3);
+
+    // Condensadora externa pendurada na lateral direita da casa (como o relógio na ref_hq2!)
+    drawCondenser(915, 975, 155, 125, u * 4.5, C.green);
   });
 
-  // Badge -40% NA CONTA estourando no beat de "quarenta por cento" (2.66s)
+  // Destaque -40% NA CONTA DE LUZ no gramado (entra no beat "quarenta por cento" 2.66s)
   const b40 = back(P(u, 2.55, 3.25));
   if (b40 > 0) {
-    const pulse = 1 + Math.sin(u * 5.2) * 0.03;
-    popAt(540, 825, Math.max(0.001, b40) * pulse, () => {
-      autoPill(540, 825, '-40% NA CONTA DE LUZ', C.neon, C.deep, C.deep, 36, 86, 1, 780);
+    const pulse = 1 + Math.sin(u * 4.8) * 0.025;
+    popAt(540, 1410, Math.max(0.001, b40) * pulse, () => {
+      flatPill(540, 1410, 'ATÉ -40% NA CONTA DE LUZ', C.yellow, C.ink, C.ink, 38, 92, 1, 860, true);
     });
   }
 
-  // Pílulas de contraste (4.4s e 5.5s)
-  const p1 = back(P(u, 4.2, 4.9));
-  if (p1 > 0) popAt(540, 990, Math.max(0.001, p1), () => autoPill(540, 990, 'MOTOR LIGADO SEM PARAR', C.card, C.turq, C.turq, 28, 78));
-
-  const p2 = back(P(u, 5.1, 5.8));
-  if (p2 > 0) popAt(540, 1098, Math.max(0.001, p2), () => autoPill(540, 1098, 'VS. APARELHO QUE DESLIGA SOZINHO', C.card, C.alert, C.alert, 28, 78));
-
-  // Card de gancho final da cena 1 ("a física explica" 7.72s)
-  const fin = back(P(u, 7.1, 7.9));
-  if (fin > 0) {
-    popAt(540, 1320, Math.max(0.001, fin), () => {
-      rrect(96, 1200, 888, 230, 36, C.surface, C.neon, 5);
-      fitTxt('PARECE IMPOSSÍVEL, MAS É FÍSICA', 540, 1296, 800, 42, C.neon, 'center', 900);
-      fitTxt('O SEGREDO ESTÁ NO JEITO QUE O MOTOR TRABALHA', 540, 1368, 800, 27, C.pale, 'center', 700);
-    });
+  // Sub-frase limpa no gramado (entra em "a física explica" 7.1s)
+  const f1 = P(u, 6.8, 7.6);
+  if (f1 > 0) {
+    fitTxt('A física explica por que o motor não para.', 540, 1532, 900, 34, C.navy, 'center', 800, f1);
   }
 }
 
-/* ===== CENA 2: O MITO & PICOS DO AR CONVENCIONAL (9.71s - 29.55s) ===== */
+/* ===== CENA 2: O MITO & OS PICOS DO AR COMUM ON/OFF (9.71s - 29.55s) ===== */
 function S2(u) {
-  bgFill(u, '#3A1940');
-  reveal('AR COMUM (ON/OFF):', 76, 210, 928, 70, C.pale, P(u, 0.12, 0.8));
-  reveal('O PICO DE ENERGIA', 76, 294, 928, 74, C.alert, P(u, 0.45, 1.15));
+  // Fundo lavanda-gelo limpo idêntico à referência
+  g.fillStyle = C.lav; g.fillRect(0, 0, W, H);
+  drawEditorialHeader('O erro do ar comum:', 'Liga no máximo', 'e desliga de vez', C.coral, C.ink, C.coral, u);
 
-  // Ciclo On/Off simulado (alterna entre 100% e 0% para mostrar visualmente o liga/desliga)
+  // Ciclo On/Off simulado (liga 100% -> desliga 0%)
   const cycle = ((u * 0.42) % 1);
   const isOn = cycle < 0.56;
-  const isSpike = cycle < 0.14;
-  const rotorAngle = isOn ? u * 14 : Math.floor(u * 0.42) * 18;
+  const rotorAngle = isOn ? u * 16 : Math.floor(u * 0.42) * 20;
 
-  // Card 1: Compressor Binário 0% ou 100% + Termômetro oscilando
-  const c1 = back(P(u, 0.4, 1.1));
-  if (c1 > 0) {
-    popAt(540, 535, Math.max(0.001, c1), () => {
-      rrect(96, 365, 888, 340, 38, isSpike ? C.darkRed : C.card, isOn ? C.alert : C.violet, 5);
-      fitTxt('COMPRESSOR DE ROTAÇÃO FIXA', 540, 428, 800, 28, C.lilac, 'center', 700);
+  // Ilustração aberta (sem card pesado!): Condensadora + Estado 0%/100% + Termômetro oscilando
+  const p1 = back(P(u, 0.35, 1.0));
+  popAt(540, 650, Math.max(0.001, p1), () => {
+    // Condensadora à esquerda
+    drawCondenser(300, 625, 340, 220, rotorAngle, isOn ? C.coral : '#CBD5E1');
+    // Tag binária 0% ou 100% sobre a condensadora
+    flatPill(300, 775, isOn ? '100% · MÁXIMO!' : '0% · DESLIGADO', isOn ? C.coral : C.white, C.ink, isOn ? C.white : C.ink, 28, 64, 1, 340, true);
 
-      // Rotor à esquerda
-      drawRotor(240, 565, 92, rotorAngle, isOn ? C.alert : C.violet, isOn ? C.alert : C.lilac);
+    // Termômetro ilustrado à direita oscilando ±2°C
+    const tempVal = isOn ? lerp(25, 21, clamp(cycle / 0.56)) : lerp(21, 25, clamp((cycle - 0.56) / 0.44));
+    const tx = 755, ty = 615;
+    rrect(tx - 150, ty - 115, 300, 230, 32, C.white, C.ink, 6);
+    // Tubo de mercúrio desenhado
+    rrect(tx - 102, ty - 75, 28, 128, 14, '#E2E8F0', C.ink, 4);
+    const fillH = lerp(42, 108, (tempVal - 20) / 6);
+    rrect(tx - 98, ty + 50 - fillH, 20, fillH, 10, tempVal > 23.5 ? C.coral : C.blue, null, 0);
+    circ(tx - 88, ty + 62, 24, tempVal > 23.5 ? C.coral : C.blue, C.ink, 4);
+    // Leitura da temperatura
+    fitTxt('QUARTO', tx + 36, ty - 38, 165, 24, C.muted, 'center', 800);
+    fitTxt(`${tempVal.toFixed(0)}°C`, tx + 36, ty + 34, 165, 64, tempVal > 23.5 ? C.coral : C.blue, 'center', 900);
+    fitTxt('oscila ±2°C', tx + 36, ty + 80, 165, 24, C.coral, 'center', 800);
+  });
 
-      // Estado central (0% ou 100%)
-      rrect(370, 470, 330, 185, 26, C.surface, isOn ? C.alert : C.lilac, 4);
-      fitTxt(isOn ? '100%' : '0%', 535, 568, 270, 82, isOn ? C.alert : C.lilac, 'center', 900);
-      fitTxt(isOn ? 'POTÊNCIA MÁXIMA' : 'DESLIGADO', 535, 622, 270, 24, C.pale, 'center', 800);
+  // Gráfico editorial limpo direto no fundo lavanda (como ref_hq3.jpg!)
+  const gp = P(u, 7.6, 8.3);
+  if (gp > 0) {
+    g.save(); g.globalAlpha *= gp;
+    fitTxt('Consumo de energia ao longo da noite', 84, 935, 912, 32, C.ink, 'left', 800);
 
-      // Termômetro à direita oscilando ±2°C
-      const tempVal = isOn ? lerp(25, 21, clamp(cycle / 0.56)) : lerp(21, 25, clamp((cycle - 0.56) / 0.44));
-      rrect(735, 470, 205, 185, 26, C.deep, C.violet, 3);
-      fitTxt('QUARTO', 837, 514, 165, 22, C.lilac, 'center', 700);
-      fitTxt(`${tempVal.toFixed(0)}°C`, 837, 582, 165, 54, tempVal > 23.5 ? C.alert : C.turq, 'center', 900);
-      fitTxt('OSCILA ±2°C', 837, 628, 165, 20, C.alert, 'center', 800);
+    const gx = 96, gy = 985, gw = 888, gh = 340;
+    // Linha de base e eixo Y minimalistas (estilo editorial, sem caixa!)
+    ln(gx, gy + gh, gx + gw, gy + gh, C.ink, 5);
+    ln(gx, gy, gx, gy + gh, C.ink, 5);
+    ln(gx + 10, gy + 55, gx + gw, gy + 55, C.coral, 3, [14, 14], 0.45);
+
+    const trace = ease(P(u, 8.2, 17.5));
+    const pts = [
+      [0.00, 0.92], [0.06, 0.92], [0.09, 0.08], [0.13, 0.42], [0.27, 0.44], [0.29, 0.92],
+      [0.41, 0.92], [0.44, 0.06], [0.48, 0.42], [0.62, 0.44], [0.64, 0.92],
+      [0.76, 0.92], [0.79, 0.07], [0.83, 0.42], [0.96, 0.44], [1.00, 0.44]
+    ];
+    g.save();
+    g.beginPath(); g.rect(gx, gy - 30, gw * trace, gh + 40); g.clip();
+    g.beginPath();
+    pts.forEach(([fx, fy], idx) => {
+      const px = gx + 14 + fx * (gw - 28);
+      const py = gy + 18 + fy * (gh - 30);
+      idx === 0 ? g.moveTo(px, py) : g.lineTo(px, py);
     });
-  }
+    g.strokeStyle = C.coral; g.lineWidth = 9; g.lineJoin = 'round'; g.stroke();
+    g.restore();
 
-  // Card 2: Gráfico de Consumo Elétrico em Dente de Serra com PICOS DE PARTIDA!
-  const c2 = back(P(u, 7.6, 8.4));
-  if (c2 > 0) {
-    popAt(540, 995, Math.max(0.001, c2), () => {
-      rrect(96, 745, 888, 495, 38, C.card, C.alert, 5);
-      fitTxt('CONSUMO ELÉTRICO NO TEMPO (ON/OFF)', 540, 814, 800, 30, C.pale, 'center', 900);
-
-      // Área do gráfico
-      const gx = 156, gy = 860, gw = 768, gh = 295;
-      rrect(gx, gy, gw, gh, 20, '#180E2D', 'rgba(167,139,250,0.28)', 2.5);
-      // Linhas de grade horizontais
-      for (let i = 1; i <= 3; i++) {
-        ln(gx + 16, gy + (gh / 4) * i, gx + gw - 16, gy + (gh / 4) * i, 'rgba(167,139,250,0.16)', 2, [8, 8]);
+    // Raios amarelos + selo PICO! acima de cada arrancada
+    [0.09, 0.44, 0.79].forEach((fx, idx) => {
+      if (trace > fx + 0.02) {
+        const sx = gx + 14 + fx * (gw - 28);
+        const sy = gy + 24;
+        const pulse = 1 + Math.sin(u * 9 + idx) * 0.08;
+        popAt(sx, sy, pulse, () => boltIcon(sx, sy, 0.78, C.yellow));
+        rrect(sx + 24, sy - 20, 96, 38, 19, C.coral, C.ink, 3.5);
+        fitTxt('PICO!', sx + 72, sy + 7, 74, 21, C.white, 'center', 900);
       }
-
-      // Curva com 3 picos de arrancada desenhando progressivamente
-      const trace = ease(P(u, 8.5, 17.5));
-      const pts = [
-        [0.00, 0.90], [0.06, 0.90], [0.09, 0.08], [0.13, 0.42], [0.26, 0.44], [0.28, 0.90],
-        [0.40, 0.90], [0.43, 0.06], [0.47, 0.42], [0.60, 0.44], [0.62, 0.90],
-        [0.74, 0.90], [0.77, 0.07], [0.81, 0.42], [0.94, 0.44], [1.00, 0.44]
-      ];
-      g.save();
-      g.beginPath();
-      g.rect(gx, gy, gw * trace, gh);
-      g.clip();
-      g.beginPath();
-      pts.forEach(([fx, fy], idx) => {
-        const px = gx + 18 + fx * (gw - 36);
-        const py = gy + 24 + fy * (gh - 48);
-        idx === 0 ? g.moveTo(px, py) : g.lineTo(px, py);
-      });
-      g.strokeStyle = C.alert;
-      g.lineWidth = 8;
-      g.lineJoin = 'round';
-      g.stroke();
-      g.restore();
-
-      // Raios de PICO DE PARTIDA sobre os 3 picos conforme a curva passa
-      const spikes = [0.09, 0.43, 0.77];
-      spikes.forEach((fx, idx) => {
-        if (trace > fx + 0.02) {
-          const sx = gx + 18 + fx * (gw - 36);
-          const sy = gy + 44;
-          const pulse = 1 + Math.sin(u * 10 + idx) * 0.08;
-          popAt(sx, sy, pulse, () => {
-            boltIcon(sx, sy + 4, 0.72, C.alert);
-          });
-          rrect(sx + 24, sy - 16, 98, 36, 18, C.danger, C.pale, 2.5);
-          fitTxt('PICO!', sx + 73, sy + 9, 76, 20, C.pale, 'center', 900);
-        }
-      });
-
-      fitTxt('DESLIGA (0%)  →  ARRANCADA BRUSCA  →  PICO DE CORRENTE', 540, 1205, 800, 24, C.alert, 'center', 800);
     });
+
+    fitTxt('Desliga (0%)  •  arrancada brusca  •  pico alto de eletricidade', 540, 1388, 900, 28, C.muted, 'center', 700);
+    g.restore();
   }
 
-  // Card resumo na base (16.5s -> 26.2s absoluto, "puxando um pico alto")
-  const sum = back(P(u, 15.8, 16.6));
-  if (sum > 0) {
-    popAt(540, 1385, Math.max(0.001, sum), () => {
-      rrect(96, 1280, 888, 205, 36, C.darkRed, C.alert, 5);
-      fitTxt('DESLIGAR E RELIGAR GASTA MAIS', 540, 1364, 800, 42, C.pale, 'center', 900);
-      fitTxt('CADA NOVA PARTIDA EXIGE UM PICO ALTO DE ELETRICIDADE', 540, 1434, 800, 26, C.alert, 'center', 800);
+  // Fechamento limpo da cena 2 (15.8s)
+  const f2 = back(P(u, 15.6, 16.3));
+  if (f2 > 0) {
+    popAt(540, 1485, Math.max(0.001, f2), () => {
+      flatPill(540, 1485, 'CADA ARRANCADA PUXA MUITO MAIS LUZ', C.coral, C.ink, C.white, 30, 78, 1, 880, true);
     });
   }
 }
 
-/* ===== CENA 3: MECÂNICA INVERTER + ANALOGIA DO CARRO (29.55s - 52.50s) ===== */
-function S3(u) {
-  bgFill(u, '#1A3447');
-  reveal('MODELO INVERTER:', 76, 210, 928, 70, C.pale, P(u, 0.12, 0.8));
-  reveal('MARCHA LENTA CONTÍNUA', 76, 294, 928, 70, C.neon, P(u, 0.45, 1.15));
+/* ===== CENA 3A: MECÂNICA INVERTER (creme claro) + 3B: ANALOGIA DO CARRO À NOITE (íris dourada!) ===== */
+function drawS3A(u) {
+  g.fillStyle = C.creamSoft; g.fillRect(0, 0, W, H);
+  drawEditorialHeader('Já no Inverter:', 'O motor cai para', 'marcha lenta', C.greenDark, C.ink, C.blue, u);
 
-  // FASE A (0s - 15.2s): Placa Inversora + Tacômetro desacelerando + Curva plana
-  const phA = 1 - P(u, 14.8, 15.4);
-  if (phA > 0) {
-    g.save(); g.globalAlpha *= phA;
+  // RPM: sobe até 92% e desliza suavemente para 24% em "marcha lenta" (u ~ 10.5s)
+  let rpm;
+  if (u < 4.5) rpm = lerp(18, 92, easeOut(P(u, 0.8, 4.5)));
+  else if (u < 8.8) rpm = 92;
+  else rpm = lerp(92, 24, ease(P(u, 8.8, 11.4)));
+  const isCruise = u > 10.4;
 
-    // RPM do compressor: sobe até 92% para gelar, depois cai suavemente para 24% em "marcha lenta" (u ~ 10.5s)
-    let rpm;
-    if (u < 4.5) rpm = lerp(18, 92, easeOut(P(u, 0.8, 4.5)));
-    else if (u < 8.8) rpm = 92;
-    else rpm = lerp(92, 24, ease(P(u, 8.8, 11.4)));
-    const isCruise = u > 10.4;
-
-    const ca = back(P(u, 0.35, 1.05));
-    popAt(540, 695, Math.max(0.001, ca), () => {
-      rrect(96, 365, 888, 650, 40, C.card, isCruise ? C.neon : C.turq, 5);
-
-      // Placa Inversora (topo do card)
-      rrect(156, 408, 768, 114, 24, C.surface, C.turq, 3.5);
-      circ(218, 465, 24, C.turq, C.deep, 3);
-      fitTxt('IC', 218, 474, 36, 22, C.deep, 'center', 900);
-      fitTxt('PLACA ELETRÔNICA INVERSORA', 268, 457, 610, 30, C.pale, 'left', 900);
-      fitTxt('AJUSTA A VELOCIDADE DO MOTOR EM TEMPO REAL', 268, 497, 610, 22, C.turq, 'left', 700);
-
-      // Pulso de dados da placa pro tacômetro
-      ln(540, 524, 540, 578, isCruise ? C.neon : C.turq, 7, [12, 10], 1, -u * 55);
-
-      // Tacômetro semicircular de rotação (ponteiro nunca cruza o texto)
-      const tcx = 540, tcy = 776, tr = 172;
-      g.save();
-      g.beginPath(); g.arc(tcx, tcy, tr, Math.PI, Math.PI * 2);
-      g.strokeStyle = '#180E2D'; g.lineWidth = 32; g.lineCap = 'round'; g.stroke();
-      const endAng = Math.PI + (rpm / 100) * Math.PI;
-      g.beginPath(); g.arc(tcx, tcy, tr, Math.PI, endAng);
-      g.strokeStyle = isCruise ? C.neon : C.turq; g.lineWidth = 32; g.lineCap = 'round'; g.stroke();
-      g.restore();
-
-      // Ponteiro limpo
-      const nAng = Math.PI + (rpm / 100) * Math.PI;
-      ln(tcx, tcy, tcx + Math.cos(nAng) * (tr - 26), tcy + Math.sin(nAng) * (tr - 26), C.pale, 10);
-      circ(tcx, tcy, 20, C.pale, C.deep, 5);
-
-      // Leitura digital limpa abaixo do pivô (zero cruzamento com o ponteiro!)
-      fitTxt(`${Math.round(rpm)}% DE ROTAÇÃO`, tcx, 868, 520, 48, isCruise ? C.neon : C.turq, 'center', 900);
-      autoPill(
-        tcx, 948,
-        isCruise ? 'MARCHA LENTA SILENCIOSA' : 'RESFRIANDO O AMBIENTE',
-        isCruise ? C.neon : C.surface,
-        isCruise ? C.deep : C.turq,
-        isCruise ? C.deep : C.turq,
-        28, 66, 1, 680
-      );
-    });
-
-    // Curva de consumo suave abaixo (1050..1450)
-    const cb = back(P(u, 6.2, 7.0));
-    if (cb > 0) {
-      popAt(540, 1255, Math.max(0.001, cb), () => {
-        rrect(96, 1055, 888, 395, 38, C.card, C.neon, 5);
-        fitTxt('CONSUMO SUAVE · SEM PICOS DE PARTIDA', 540, 1122, 800, 30, C.neon, 'center', 900);
-        const gx = 156, gy = 1158, gw = 768, gh = 200;
-        rrect(gx, gy, gw, gh, 18, '#180E2D', 'rgba(57,255,136,0.28)', 2.5);
-
-        // Fantasma do ar comum (linha tracejada coral)
-        g.save();
-        g.beginPath();
-        const ghost = [[0, 0.85], [0.09, 0.12], [0.28, 0.45], [0.30, 0.85], [0.43, 0.10], [0.62, 0.45], [0.64, 0.85], [0.77, 0.11], [0.98, 0.45]];
-        ghost.forEach(([fx, fy], idx) => idx ? g.lineTo(gx + 16 + fx * (gw - 32), gy + 18 + fy * (gh - 36)) : g.moveTo(gx + 16 + fx * (gw - 32), gy + 18 + fy * (gh - 36)));
-        g.strokeStyle = C.alert; g.lineWidth = 4; g.setLineDash([10, 10]); g.globalAlpha = 0.42; g.stroke();
-        g.restore();
-
-        // Curva suave do Inverter em verde neon
-        const trP = ease(P(u, 6.6, 12.2));
-        g.save();
-        g.beginPath(); g.rect(gx, gy, gw * trP, gh); g.clip();
-        g.beginPath();
-        for (let s = 0; s <= 60; s++) {
-          const f = s / 60;
-          const fy = f < 0.22 ? lerp(0.82, 0.30, easeOut(f / 0.22))
-            : f < 0.45 ? lerp(0.30, 0.66, ease((f - 0.22) / 0.23))
-            : 0.66 + Math.sin(f * 18) * 0.015;
-          const px = gx + 16 + f * (gw - 32);
-          const py = gy + 18 + fy * (gh - 36);
-          s === 0 ? g.moveTo(px, py) : g.lineTo(px, py);
-        }
-        g.strokeStyle = C.neon; g.lineWidth = 9; g.lineCap = 'round'; g.stroke();
-        g.restore();
-
-        fitTxt('MOTOR NÃO DESLIGA · MANTÉM 23°C ESTÁVEL', 540, 1412, 800, 26, C.pale, 'center', 800);
-      });
+  // Chip Placa Inversora flutuando limpo no topo da ilustração
+  const cp = back(P(u, 0.4, 1.0));
+  popAt(540, 485, Math.max(0.001, cp), () => {
+    rrect(210, 425, 660, 114, 26, C.white, C.ink, 5.5);
+    // Pinos do microchip nas laterais
+    for (let i = 0; i < 3; i++) {
+      ln(186, 456 + i * 26, 208, 456 + i * 26, C.ink, 6);
+      ln(872, 456 + i * 26, 894, 456 + i * 26, C.ink, 6);
     }
+    circ(275, 482, 28, C.blue, C.ink, 4);
+    fitTxt('IC', 275, 492, 40, 24, C.white, 'center', 900);
+    fitTxt('Placa eletrônica inversora', 325, 475, 510, 32, C.ink, 'left', 900);
+    fitTxt('varia a rotação do compressor sem desligar', 325, 514, 510, 23, C.muted, 'left', 700);
+  });
+
+  // Fio tracejado animado conectando a placa ao tacômetro
+  ln(540, 542, 540, 615, isCruise ? C.green : C.blue, 7, [14, 12], 1, -u * 55);
+
+  // Tacômetro Flat Vector limpo (direto no fundo creme, zero caixa!)
+  const tcx = 540, tcy = 815, tr = 186;
+  g.save();
+  g.beginPath(); g.arc(tcx, tcy, tr, Math.PI, Math.PI * 2);
+  g.strokeStyle = '#E2E8F0'; g.lineWidth = 36; g.lineCap = 'round'; g.stroke();
+  g.beginPath(); g.arc(tcx, tcy, tr, Math.PI, Math.PI + (rpm / 100) * Math.PI);
+  g.strokeStyle = isCruise ? C.green : C.blue; g.lineWidth = 36; g.lineCap = 'round'; g.stroke();
+  g.restore();
+
+  // Contorno fino editorial do arco externo
+  g.save();
+  g.beginPath(); g.arc(tcx, tcy, tr + 18, Math.PI, Math.PI * 2);
+  g.strokeStyle = C.ink; g.lineWidth = 4; g.stroke();
+  g.restore();
+
+  // Ponteiro escuro + pivô (leitura sempre abaixo -> zero cruzamento!)
+  const nAng = Math.PI + (rpm / 100) * Math.PI;
+  ln(tcx, tcy, tcx + Math.cos(nAng) * (tr - 28), tcy + Math.sin(nAng) * (tr - 28), C.ink, 11);
+  circ(tcx, tcy, 22, C.yellow, C.ink, 5);
+
+  fitTxt(`${Math.round(rpm)}% de rotação`, tcx, 898, 520, 48, C.ink, 'center', 900);
+  flatPill(
+    tcx, 976,
+    isCruise ? 'MARCHA LENTA SILENCIOSA' : 'RESFRIANDO O QUARTO',
+    isCruise ? C.green : C.blue,
+    C.ink,
+    C.white,
+    28, 68, 1, 620, true
+  );
+
+  // Curva de consumo suave abaixo (entra em 6.2s)
+  const gp = P(u, 6.0, 6.8);
+  if (gp > 0) {
+    g.save(); g.globalAlpha *= gp;
+    const gx = 104, gy = 1105, gw = 872, gh = 260;
+    ln(gx, gy + gh, gx + gw, gy + gh, C.ink, 5);
+    ln(gx, gy, gx, gy + gh, C.ink, 5);
+
+    // Linha fantasma do ar comum (coral tracejado)
+    g.save();
+    g.beginPath();
+    const ghost = [[0, 0.88], [0.09, 0.12], [0.28, 0.45], [0.30, 0.88], [0.43, 0.10], [0.62, 0.45], [0.64, 0.88], [0.77, 0.11], [0.98, 0.45]];
+    ghost.forEach(([fx, fy], idx) => idx ? g.lineTo(gx + 14 + fx * (gw - 28), gy + 16 + fy * (gh - 30)) : g.moveTo(gx + 14 + fx * (gw - 28), gy + 16 + fy * (gh - 30)));
+    g.strokeStyle = C.coral; g.lineWidth = 4; g.setLineDash([12, 12]); g.globalAlpha = 0.45; g.stroke();
     g.restore();
-  }
 
-  // FASE B (15.2s - fim): Analogia do Carro (Estrada Livre vs. Semáforos)
-  const phB = P(u, 15.1, 15.7);
-  if (phB > 0) {
-    g.save(); g.globalAlpha *= phB;
-    autoPill(540, 410, 'ANALOGIA DO CARRO: ESTRADA VS. SEMÁFOROS', C.card, C.turq, C.turq, 26, 70, 1, 888);
+    // Curva suave do Inverter (verde esmeralda grossa)
+    const trP = ease(P(u, 6.4, 12.2));
+    g.save();
+    g.beginPath(); g.rect(gx, gy, gw * trP, gh); g.clip();
+    g.beginPath();
+    for (let s = 0; s <= 60; s++) {
+      const f = s / 60;
+      const fy = f < 0.22 ? lerp(0.84, 0.28, easeOut(f / 0.22))
+        : f < 0.45 ? lerp(0.28, 0.66, ease((f - 0.22) / 0.23))
+        : 0.66 + Math.sin(f * 16) * 0.014;
+      const px = gx + 14 + f * (gw - 28);
+      const py = gy + 16 + fy * (gh - 30);
+      s === 0 ? g.moveTo(px, py) : g.lineTo(px, py);
+    }
+    g.strokeStyle = C.green; g.lineWidth = 10; g.lineCap = 'round'; g.stroke();
+    g.restore();
 
-    // Pista 1: Ar Comum = Para e arranca no semáforo
-    rrect(96, 480, 888, 375, 36, C.darkRed, C.alert, 5);
-    fitTxt('AR COMUM · FREIA E ARRANCA NO SEMÁFORO', 540, 545, 800, 30, C.alert, 'center', 900);
-    // Estrada
-    rrect(146, 590, 788, 165, 22, '#1A112A', null, 0);
-    ln(170, 672, 910, 672, 'rgba(245,243,255,0.28)', 5, [28, 24]);
-    // 2 semáforos vermelhos pulsando
-    [430, 750].forEach((sx, idx) => {
-      rrect(sx - 18, 598, 36, 72, 10, '#120A20', C.lilac, 2);
-      const redOn = ((u * 1.4 + idx * 0.5) % 1) < 0.55;
-      circ(sx, 620, 10, redOn ? C.alert : '#4A2535');
-      circ(sx, 650, 10, redOn ? '#1B3A2C' : C.neon);
-    });
-    // Carro dando trancos
-    const stPhase = ((u - 15) * 0.45) % 1;
-    const stopGoX = stPhase < 0.25 ? 270
-      : stPhase < 0.48 ? lerp(270, 580, ease((stPhase - 0.25) / 0.23))
-      : stPhase < 0.72 ? 580
-      : lerp(580, 820, ease((stPhase - 0.72) / 0.28));
-    const isLurch = (stPhase >= 0.25 && stPhase < 0.42) || (stPhase >= 0.72 && stPhase < 0.88);
-    drawCar(stopGoX, 704, C.alert, isLurch, u);
-    fitTxt('GASTA MUITO MAIS A CADA ARRANCADA', 540, 816, 800, 26, C.pale, 'center', 800);
-
-    // Pista 2: Inverter = Velocidade constante na estrada
-    rrect(96, 895, 888, 375, 36, C.darkGreen, C.neon, 5);
-    fitTxt('INVERTER · VELOCIDADE CONSTANTE NA ESTRADA', 540, 960, 800, 30, C.neon, 'center', 900);
-    rrect(146, 1005, 788, 165, 22, '#102424', null, 0);
-    // Faixas da estrada correndo suavemente para a esquerda
-    ln(170, 1088, 910, 1088, 'rgba(57,255,136,0.45)', 6, [34, 26], 1, u * 160);
-    // Rastro suave verde neon atrás do carro
-    ln(200, 1118, 490, 1118, C.neon, 10, null, 0.55);
-    drawCar(560 + Math.sin(u * 2.2) * 18, 1116, C.neon, false, u);
-    fitTxt('RITMO CONSTANTE · CONSUMO MÍNIMO DE ENERGIA', 540, 1232, 800, 26, C.pale, 'center', 800);
-
-    // Pílula de fechamento da analogia
-    autoPill(540, 1365, 'MANTER O RITMO GASTA MENOS QUE ARRANCAR', C.neon, C.deep, C.deep, 28, 78, 1, 888);
+    fitTxt('Sem picos de partida · temperatura cravada em 23 °C', 540, 1430, 900, 30, C.ink, 'center', 800);
     g.restore();
   }
 }
 
-/* ===== CENA 4: IMPACTO NO BOLSO E NA ROTINA (52.50s - 70.61s) ===== */
+function drawS3B(u) {
+  // Céu noturno azul-marinho profundo (idêntico à cena noturna dentro do círculo dourado da ref_hq3!)
+  g.fillStyle = C.night; g.fillRect(0, 0, W, H);
+  // Estrelinhas sutis + lua crescente
+  for (let i = 0; i < 16; i++) {
+    const sx = (i * 173 + 60) % W;
+    const sy = 150 + ((i * 119) % 340);
+    circ(sx, sy, 3 + (i % 3), C.yellow, null, 0, 0.35 + Math.sin(u * 3 + i) * 0.25);
+  }
+  circ(910, 260, 44, C.yellow);
+  circ(928, 248, 38, C.night);
+
+  drawEditorialHeader('Pense num carro à noite:', 'Estrada livre', 'vs. semáforos', C.yellow, C.white, C.green, u);
+
+  // PISTA 1: Cidade com semáforos (para e arranca)
+  fitTxt('Ar comum · acelera e freia no semáforo', 84, 520, 912, 32, C.coral, 'left', 800);
+  rrect(72, 550, 936, 230, 28, '#1E293B', C.coral, 5);
+  ln(105, 665, 975, 665, 'rgba(255,255,255,0.28)', 6, [30, 24]);
+  // 2 Semáforos
+  [415, 765].forEach((sx, idx) => {
+    rrect(sx - 20, 566, 40, 82, 12, C.night, C.white, 3);
+    const redOn = ((u * 1.4 + idx * 0.5) % 1) < 0.55;
+    circ(sx, 590, 11, redOn ? C.coral : '#472530');
+    circ(sx, 624, 11, redOn ? '#173B30' : C.green);
+  });
+  const stPhase = ((u - 15) * 0.45) % 1;
+  const stopGoX = stPhase < 0.25 ? 245
+    : stPhase < 0.48 ? lerp(245, 575, ease((stPhase - 0.25) / 0.23))
+    : stPhase < 0.72 ? 575
+    : lerp(575, 845, ease((stPhase - 0.72) / 0.28));
+  const isLurch = (stPhase >= 0.25 && stPhase < 0.42) || (stPhase >= 0.72 && stPhase < 0.88);
+  drawFlatCar(stopGoX, 706, C.coral, isLurch, u);
+  fitTxt('Mais esforço e mais consumo a cada parada', 540, 835, 900, 28, '#CBD5E1', 'center', 700);
+
+  // PISTA 2: Estrada livre (velocidade constante)
+  fitTxt('Inverter · velocidade constante na estrada', 84, 965, 912, 32, C.green, 'left', 800);
+  rrect(72, 995, 936, 230, 28, '#132B2E', C.green, 5);
+  ln(105, 1110, 975, 1110, 'rgba(16,196,141,0.55)', 6, [36, 26], 1, u * 170);
+  ln(180, 1140, 475, 1140, C.green, 9, null, 0.55);
+  drawFlatCar(560 + Math.sin(u * 2.4) * 18, 1148, C.green, false, u);
+  fitTxt('Ritmo contínuo com gasto mínimo de energia', 540, 1280, 900, 28, '#CBD5E1', 'center', 700);
+
+  flatPill(540, 1415, 'MANTER O RITMO GASTA MUITO MENOS', C.yellow, C.ink, C.ink, 30, 80, 1, 880, false);
+}
+
+function S3(u) {
+  // Transição icônica de íris circular DOURADA (#F5B841) de Dia (3A) para Noite (3B) em u = 15.0s ("Pense num carro:")!
+  const irisT = P(u, 14.85, 15.65);
+  if (irisT <= 0) {
+    drawS3A(u);
+  } else if (irisT >= 1) {
+    drawS3B(u);
+  } else {
+    drawS3A(u);
+    const p = ease(irisT);
+    const R = p * 2350;
+    g.save(); g.beginPath(); g.arc(540, 900, R, 0, Math.PI * 2); g.clip();
+    drawS3B(u);
+    g.restore();
+    g.save(); g.beginPath(); g.arc(540, 900, R, 0, Math.PI * 2);
+    g.strokeStyle = C.gold; g.lineWidth = 34 * (1 - p * 0.4); g.stroke(); g.restore();
+  }
+}
+
+/* ===== CENA 4: IMPACTO NO BOLSO — GRÁFICO EDITORIAL LIMPO (52.50s - 70.61s) ===== */
 function S4(u) {
-  bgFill(u, '#1F2A52');
-  reveal('IMPACTO NO BOLSO:', 76, 210, 928, 70, C.pale, P(u, 0.12, 0.8));
-  reveal('ATÉ 40% DE ECONOMIA', 76, 294, 928, 72, C.neon, P(u, 0.45, 1.15));
+  g.fillStyle = C.lav; g.fillRect(0, 0, W, H);
+  drawEditorialHeader('No fim do mês:', 'Até 40% menos', 'na conta de luz', C.coral, C.ink, C.blue, u);
 
-  // Card 1: Comparativo de barras (Inmetro · 8h/dia)
-  const c1 = back(P(u, 0.45, 1.15));
-  if (c1 > 0) {
-    popAt(540, 585, Math.max(0.001, c1), () => {
-      rrect(96, 365, 888, 425, 38, C.card, C.turq, 5);
-      fitTxt('COMPARATIVO BASEADO NO INMETRO (8H/DIA)', 540, 434, 800, 28, C.lilac, 'center', 800);
+  // Gráfico de barras verticais limpo direto no fundo lavanda (exatamente como ref_hq3.jpg!)
+  const baseY = 935;
+  const maxH = 380;
+  const b1H = maxH * easeOut(P(u, 1.2, 3.8));
+  const b2H = maxH * 0.60 * easeOut(P(u, 4.8, 8.2));
 
-      const bx = 160, bw = 760;
-      // Barra 1: Ar Comum
-      fitTxt('AR COMUM (ON/OFF)', bx, 505, 500, 28, C.alert, 'left', 800);
-      rrect(bx, 522, bw, 62, 18, '#1A0F30', null, 0);
-      const b1 = easeOut(P(u, 1.5, 4.0));
-      rrect(bx, 522, bw * b1, 62, 18, C.alert, C.deep, 3);
-      if (b1 > 0.5) fitTxt('100% DO CONSUMO', bx + bw / 2, 563, bw - 64, 26, C.deep, 'center', 900);
+  // Linha tracejada coral marcando o topo de 100%
+  if (b1H > 50) ln(150, baseY - maxH, 930, baseY - maxH, C.coral, 4, [16, 14], 0.65);
 
-      // Barra 2: Inverter Selo A
-      fitTxt('AR INVERTER (SELO PROCEL A)', bx, 646, 560, 28, C.neon, 'left', 800);
-      rrect(bx, 663, bw, 62, 18, '#1A0F30', null, 0);
-      const b2 = easeOut(P(u, 5.2, 8.2));
-      rrect(bx, 663, bw * 0.60 * b2, 62, 18, C.neon, C.deep, 3);
-      if (b2 > 0.5) fitTxt('60% DO CONSUMO', bx + (bw * 0.60) / 2, 704, bw * 0.54, 26, C.deep, 'center', 900);
+  // Barra 1: Ar Comum (100% · Coral)
+  const x1 = 235, bw = 230;
+  if (b1H > 4) {
+    rrect(x1, baseY - b1H, bw, b1H, [24, 24, 0, 0], C.coral, C.ink, 6);
+    if (b1H > 80) fitTxt('100%', x1 + bw / 2, baseY - b1H + 74, bw - 40, 48, C.white, 'center', 900);
+  }
 
-      // Chamada -40% na parte economizada da barra
-      const saveP = back(P(u, 8.8, 9.6));
-      if (saveP > 0) {
-        popAt(bx + bw * 0.80, 694, Math.max(0.001, saveP), () => {
-          rrect(bx + bw * 0.63, 663, bw * 0.37, 62, 18, C.darkGreen, C.neon, 3.5);
-          fitTxt('-40% NA CONTA', bx + bw * 0.815, 704, bw * 0.31, 25, C.neon, 'center', 900);
-        });
-      }
+  // Barra 2: Inverter (60% · Verde Esmeralda)
+  const x2 = 615;
+  if (b2H > 4) {
+    rrect(x2, baseY - b2H, bw, b2H, [24, 24, 0, 0], C.green, C.ink, 6);
+    if (b2H > 80) fitTxt('60%', x2 + bw / 2, baseY - b2H + 74, bw - 40, 48, C.white, 'center', 900);
+  }
+
+  // Badge -40% acima da barra do Inverter (entra em 8.8s -> "quarenta por cento")
+  const sv = back(P(u, 8.6, 9.4));
+  if (sv > 0) {
+    const sy = baseY - maxH + 72;
+    popAt(x2 + bw / 2, sy, Math.max(0.001, sv), () => {
+      flatPill(x2 + bw / 2, sy, '-40%', C.yellow, C.ink, C.ink, 40, 74, 1, 220, true);
     });
   }
 
-  // Card 2: R$ 500 a R$ 700 por ano (entra em ~11.3s -> 63.8s "quinhentos a setecentos")
-  const c2 = back(P(u, 10.8, 11.6));
+  // Linha de base preta editorial + rótulos limpos abaixo (estilo ref_hq3.jpg!)
+  ln(145, baseY, 935, baseY, C.ink, 6);
+  fitTxt('Ar comum', x1 + bw / 2, baseY + 52, 260, 32, C.ink, 'center', 800);
+  fitTxt('Inverter Selo A', x2 + bw / 2, baseY + 52, 280, 32, C.blue, 'center', 800);
+  fitTxt('Comparativo baseado no Inmetro · uso de 8h por dia', 540, baseY + 104, 900, 26, C.muted, 'center', 700);
+
+  // Destaque R$ 500 a R$ 700 / ano (entra em 10.8s -> 63.3s "quinhentos a setecentos")
+  const c2 = back(P(u, 10.6, 11.4));
   if (c2 > 0) {
-    const pulse = 1 + Math.sin(u * 4.5) * 0.016;
-    popAt(540, 995, Math.max(0.001, c2) * pulse, () => {
-      rrect(96, 825, 888, 330, 40, C.darkGreen, C.neon, 5.5);
-      fitTxt('ECONOMIA ESTIMADA EM 12.000 BTUs (8H/DIA)', 540, 900, 800, 26, C.lilac, 'center', 800);
-      const cnt = easeOut(P(u, 11.2, 13.0));
-      const v1 = Math.round(500 * cnt), v2 = Math.round(700 * cnt);
-      fitTxt(`R$ ${v1} a R$ ${v2}`, 540, 1018, 600, 82, C.neon, 'center', 900);
-      fitTxt('ECONOMIZADOS POR ANO NO SEU BOLSO', 540, 1098, 800, 30, C.pale, 'center', 800);
-
-      // Moedas decorativas com folga garantida de 50px+ do texto central
-      coin(162, 992, 30, 'R$', C.neon, cnt);
-      coin(918, 992, 30, 'R$', C.neon, cnt);
+    const cnt = easeOut(P(u, 11.0, 12.8));
+    const v1 = Math.round(500 * cnt), v2 = Math.round(700 * cnt);
+    popAt(540, 1225, Math.max(0.001, c2), () => {
+      // Sombra editorial deslocada + cartão branco nítido com contorno grafite
+      rrect(112, 1108, 872, 232, 34, C.ink, null, 0);
+      rrect(102, 1098, 872, 232, 34, C.white, C.ink, 6);
+      fitTxt('ECONOMIA ANUAL EM 12.000 BTUs (8H/DIA)', 538, 1158, 790, 26, C.muted, 'center', 800);
+      fitTxt(`R$ ${v1} a R$ ${v2}`, 538, 1248, 760, 82, C.greenDark, 'center', 900);
+      fitTxt('a menos na sua conta de luz por ano', 538, 1298, 790, 28, C.ink, 'center', 700);
     });
   }
 
-  // Cards extras na base: Gela mais rápido + Menos barulho (u = 14.5s e 15.6s)
-  const bLeft = back(P(u, 14.3, 15.0));
-  if (bLeft > 0) {
-    popAt(310, 1335, Math.max(0.001, bLeft), () => {
-      rrect(96, 1195, 428, 275, 34, C.card, C.turq, 4.5);
-      circ(310, 1272, 42, C.turq, C.deep, 4);
-      boltIcon(310, 1272, 0.9, C.deep);
-      fitTxt('GELA MAIS RÁPIDO', 310, 1372, 360, 34, C.pale, 'center', 900);
-      fitTxt('PARTIDA INTELIGENTE', 310, 1422, 360, 23, C.turq, 'center', 700);
+  // 2 selos limpos lado a lado (entra em 14.3s e 15.3s: "gelar mais rápido e fazer menos barulho")
+  const bL = back(P(u, 14.2, 14.9));
+  if (bL > 0) {
+    popAt(310, 1445, Math.max(0.001, bL), () => {
+      flatPill(310, 1445, 'GELA MAIS RÁPIDO', C.yellow, C.ink, C.ink, 28, 78, 1, 415, true);
     });
   }
-
-  const bRight = back(P(u, 15.3, 16.0));
-  if (bRight > 0) {
-    popAt(770, 1335, Math.max(0.001, bRight), () => {
-      rrect(556, 1195, 428, 275, 34, C.card, C.violet, 4.5);
-      circ(770, 1272, 42, C.violet, C.deep, 4);
-      // Ícone minimalista de som baixo
-      poly([[752, 1262], [764, 1262], [778, 1248], [778, 1296], [764, 1282], [752, 1282]], C.deep, null, 0);
-      ln(787, 1262, 793, 1282, C.deep, 4);
-      fitTxt('MENOS BARULHO', 770, 1372, 360, 34, C.pale, 'center', 900);
-      fitTxt('SEM ESTALOS DO MOTOR', 770, 1422, 360, 23, C.lilac, 'center', 700);
+  const bR = back(P(u, 15.2, 15.9));
+  if (bR > 0) {
+    popAt(770, 1445, Math.max(0.001, bR), () => {
+      flatPill(770, 1445, 'MENOS BARULHO', C.lilac, C.ink, C.white, 28, 78, 1, 415, true);
     });
   }
 }
 
-/* ===== CENA 5: DICA DE OURO & FECHAMENTO FORTE (70.61s - 84.11s) ===== */
+/* ===== CENA 5: DICA DE OURO & FECHAMENTO EDITORIAL (70.61s - 84.11s) ===== */
 function S5(u) {
-  bgFill(u, '#2A1850');
-  reveal('PARA ECONOMIZAR', 540, 210, 920, 74, C.pale, P(u, 0.12, 0.8), 'center');
-  reveal('DE VERDADE EM CASA', 540, 294, 920, 74, C.neon, P(u, 0.45, 1.15), 'center');
+  g.fillStyle = C.cream; g.fillRect(0, 0, W, H);
+  // Faixa de grama verde-esmeralda suave lá embaixo conectando com a Cena 1!
+  g.fillStyle = C.green; g.fillRect(0, 1560, W, H - 1560);
+  ln(0, 1560, W, 1560, C.ink, 6);
 
-  // 3 Regras práticas sincronizadas com a fala (portas 3.5s · filtros 4.6s · 23°C 6.2s)
+  drawEditorialHeader('Dica de ouro:', 'Como economizar', 'de verdade', C.blue, C.ink, C.greenDark, u);
+
+  // 3 itens limpos com ícones vetoriais e sombra editorial (portas · filtros · 23 °C)
   const items = [
-    { t: 2.8, y: 375, num: '1', col: C.turq, title: 'PORTAS E JANELAS FECHADAS', sub: 'MANTÉM O MOTOR EM MARCHA LENTA' },
-    { t: 4.1, y: 585, num: '2', col: C.violet, title: 'FILTROS SEMPRE LIMPOS', sub: 'EVITA ESFORÇO EXTRA DO COMPRESSOR' },
-    { t: 5.5, y: 795, num: '3', col: C.neon, title: 'TEMPERATURA PERTO DE 23 °C', sub: 'CONFORTO COM MÁXIMA ECONOMIA' }
+    { t: 2.7, y: 450, col: C.coral, badge: '1', title: 'Portas e janelas fechadas', sub: 'Mantém o motor em marcha lenta' },
+    { t: 4.0, y: 650, col: C.blue, badge: '2', title: 'Filtros sempre limpos', sub: 'Evita esforço extra do compressor' },
+    { t: 5.4, y: 850, col: C.green, badge: '3', title: 'Temperatura perto de 23 °C', sub: 'Conforto estável com menos gasto' }
   ];
 
   items.forEach((it) => {
-    const sp = back(P(u, it.t, it.t + 0.65));
+    const sp = back(P(u, it.t, it.t + 0.6));
     if (sp > 0) {
-      popAt(540, it.y + 92, Math.max(0.001, sp), () => {
-        rrect(96, it.y, 888, 184, 34, C.card, it.col, 4.5);
-        circ(188, it.y + 92, 46, it.col, C.deep, 4.5);
-        fitTxt(it.num, 188, it.y + 110, 60, 52, C.deep, 'center', 900);
-        fitTxt(it.title, 266, it.y + 84, 680, 36, C.pale, 'left', 900);
-        fitTxt(it.sub, 266, it.y + 134, 680, 25, it.col, 'left', 700);
+      popAt(540, it.y + 82, Math.max(0.001, sp), () => {
+        rrect(104, it.y + 8, 880, 164, 30, C.ink, null, 0);
+        rrect(96, it.y, 880, 164, 30, C.white, C.ink, 5.5);
+        circ(186, it.y + 82, 46, it.col, C.ink, 5);
+        fitTxt(it.badge, 186, it.y + 100, 60, 52, C.white, 'center', 900);
+        fitTxt(it.title, 264, it.y + 76, 675, 38, C.ink, 'left', 900);
+        fitTxt(it.sub, 264, it.y + 124, 675, 27, C.muted, 'left', 700);
       });
     }
   });
 
-  // Fechamento forte sem CTA genérico (u = 7.6s -> 78.2s "Na energia elétrica...")
-  const fin = back(P(u, 7.5, 8.3));
+  // Cartão de fechamento forte em Navy + Dourado (entra em 7.5s -> "Na energia elétrica...")
+  const fin = back(P(u, 7.4, 8.2));
   if (fin > 0) {
-    const pulse = 1 + Math.sin(u * 4.5) * 0.018;
-    popAt(540, 1245, Math.max(0.001, fin) * pulse, () => {
-      rrect(96, 1045, 888, 390, 48, C.neon, C.deep, 7);
-      fitTxt('NA ENERGIA ELÉTRICA, O QUE PESA', 540, 1148, 800, 38, C.deep, 'center', 800);
-      fitTxt('NÃO É MANTER O RITMO,', 540, 1218, 800, 48, C.deep, 'center', 900);
-      fitTxt('É COMEÇAR DO ZERO.', 540, 1288, 800, 54, C.deep, 'center', 900);
-      autoPill(540, 1372, '@koisasdavidah7', C.deep, null, C.neon, 34, 68, 1, 520);
+    const pulse = 1 + Math.sin(u * 4.2) * 0.015;
+    popAt(540, 1290, Math.max(0.001, fin) * pulse, () => {
+      rrect(104, 1086, 880, 396, 42, C.ink, null, 0);
+      rrect(96, 1078, 880, 396, 42, C.navy, C.gold, 8);
+      fitTxt('Na energia elétrica, o que pesa', 536, 1184, 790, 40, C.white, 'center', 800);
+      fitTxt('não é manter o ritmo,', 536, 1256, 790, 50, C.yellow, 'center', 900);
+      fitTxt('é começar do zero.', 536, 1328, 790, 56, C.green, 'center', 900);
+      flatPill(536, 1412, '@koisasdavidah7', C.white, C.ink, C.navy, 32, 66, 1, 460, false);
     });
-
-    for (let i = 0; i < 10; i++) {
-      const ang = (i / 10) * Math.PI * 2 + u * 0.6;
-      const dist = 340 + Math.sin(u * 4 + i) * 26;
-      circ(540 + Math.cos(ang) * dist, 1240 + Math.sin(ang) * dist * 0.5, 9, i % 2 ? C.turq : C.neon, null, 0, 0.72);
-    }
   }
 }
 
-/* ===== Legenda Dinâmica Palavra por Palavra (pontuação 100% preservada + quebra limpa) ===== */
+/* ===== Legenda Dinâmica Palavra por Palavra (contraste alto em fundo claro e escuro!) ===== */
 const CAPTION_CHUNKS = (() => {
   const chunks = [];
   let cur = [];
@@ -735,7 +769,7 @@ const CAPTION_CHUNKS = (() => {
   return chunks;
 })();
 
-function drawCaptions(t, isDanger) {
+function drawCaptions(t, isAlert) {
   if (!document.getElementById('capOn').checked || !WORDS.length) return;
   let activeIdx = WORDS.findIndex(w => t >= w.s && t <= w.e + 0.12);
   if (activeIdx < 0) activeIdx = WORDS.reduce((acc, w, idx) => (t >= w.s ? idx : acc), -1);
@@ -750,7 +784,7 @@ function drawCaptions(t, isDanger) {
   const widths = chunk.map(item => g.measureText(item.w).width + padX * 2);
   const totalW = widths.reduce((a, b) => a + b, 0) + gap * (chunk.length - 1);
   let x = (W - totalW) / 2;
-  const y = 1715;
+  const y = 1720;
 
   if (totalW > 950) {
     const sc = 950 / totalW;
@@ -760,20 +794,27 @@ function drawCaptions(t, isDanger) {
   chunk.forEach((item, i) => {
     const isCurrent = item.idx === activeIdx;
     const bw = widths[i];
-    const hlCol = isDanger ? C.alert : C.neon;
-    rrect(x, y - 48, bw, 74, 18, isCurrent ? hlCol : 'rgba(18,10,36,0.84)', isCurrent ? C.deep : 'rgba(167,139,250,0.35)', isCurrent ? 4 : 2);
-    fitTxt(item.w, x + bw / 2, y + 4, bw - 24, 44, isCurrent ? C.deep : C.pale, 'center', 900);
+    const hlBg = isAlert ? C.coral : C.yellow;
+    const hlTxt = isAlert ? C.white : C.ink;
+    rrect(
+      x, y - 48, bw, 74, 18,
+      isCurrent ? hlBg : 'rgba(24,33,53,0.92)',
+      C.ink,
+      isCurrent ? 4.5 : 3
+    );
+    fitTxt(item.w, x + bw / 2, y + 4, bw - 24, 44, isCurrent ? hlTxt : C.white, 'center', 900);
     x += bw + gap;
   });
   g.restore();
 }
 
 const SCENES = [S1, S2, S3, S4, S5];
+/* Anéis de transição íris circular nas cores vibrantes da referência! */
 const ORIG = [
-  [540, 560, C.alert],
-  [540, 995, C.neon],
-  [540, 900, C.turq],
-  [540, 995, C.neon]
+  [540, 960, C.coral],
+  [540, 820, C.blue],
+  [540, 900, C.green],
+  [540, 960, C.gold]
 ];
 
 function drawScene(k, u) {
@@ -801,14 +842,14 @@ function renderAt(ctx, t, scale) {
     drawScene(k, t - ST[k]);
     g.restore();
     g.save(); g.beginPath(); g.arc(ox, oy, R, 0, Math.PI * 2);
-    g.strokeStyle = col; g.lineWidth = 30 * (1 - p) + 4; g.globalAlpha = 1 - p * 0.6; g.stroke(); g.restore();
+    g.strokeStyle = col; g.lineWidth = 36 * (1 - p * 0.45) + 4; g.stroke(); g.restore();
   } else {
     drawScene(k, t - ST[k]);
   }
 
   drawBrand(t);
   drawCaptions(t, k === 1);
-  rrect(0, H - 10, W * clamp(t / DUR), 10, 0, C.neon, null, 0, 0.9);
+  rrect(0, H - 10, W * clamp(t / DUR), 10, 0, C.blue, null, 0, 0.92);
 }
 
 /* ===== Efeitos Sonoros Sintetizados (Web Audio API) ===== */
@@ -867,11 +908,11 @@ function playSfx(ac, dest, type, t, v = 1) {
 }
 
 const CUES = [
-  { t: 0.2, ty: 'pop', v: 0.8 }, { t: 2.6, ty: 'ding', v: 0.85 }, { t: 4.3, ty: 'pop', v: 0.65 }, { t: 5.2, ty: 'pop', v: 0.65 }, { t: 7.2, ty: 'pop', v: 0.75 },
-  { t: ST[1] - 0.3, ty: 'whoosh', v: 0.9 }, { t: ST[1] + 7.8, ty: 'pop', v: 0.75 }, { t: ST[1] + 9.4, ty: 'alert', v: 0.8 }, { t: ST[1] + 15.9, ty: 'alert', v: 0.85 },
-  { t: ST[2] - 0.3, ty: 'whoosh', v: 0.9 }, { t: ST[2] + 6.4, ty: 'pop', v: 0.7 }, { t: ST[2] + 10.6, ty: 'ding', v: 0.85 }, { t: ST[2] + 15.2, ty: 'whoosh', v: 0.8 },
-  { t: ST[3] - 0.3, ty: 'whoosh', v: 0.9 }, { t: ST[3] + 8.9, ty: 'ding', v: 0.85 }, { t: ST[3] + 11.0, ty: 'coin', v: 0.9 }, { t: ST[3] + 14.4, ty: 'pop', v: 0.7 }, { t: ST[3] + 15.4, ty: 'pop', v: 0.7 },
-  { t: ST[4] - 0.3, ty: 'whoosh', v: 0.9 }, { t: ST[4] + 2.9, ty: 'click', v: 0.9 }, { t: ST[4] + 4.2, ty: 'click', v: 0.9 }, { t: ST[4] + 5.6, ty: 'click', v: 0.9 }, { t: ST[4] + 7.6, ty: 'ding', v: 0.95 }
+  { t: 0.2, ty: 'pop', v: 0.8 }, { t: 2.6, ty: 'ding', v: 0.85 }, { t: 6.9, ty: 'pop', v: 0.65 },
+  { t: ST[1] - 0.3, ty: 'whoosh', v: 0.9 }, { t: ST[1] + 7.7, ty: 'pop', v: 0.75 }, { t: ST[1] + 9.2, ty: 'alert', v: 0.8 }, { t: ST[1] + 15.7, ty: 'alert', v: 0.85 },
+  { t: ST[2] - 0.3, ty: 'whoosh', v: 0.9 }, { t: ST[2] + 6.1, ty: 'pop', v: 0.7 }, { t: ST[2] + 10.6, ty: 'ding', v: 0.85 }, { t: ST[2] + 15.0, ty: 'whoosh', v: 0.85 },
+  { t: ST[3] - 0.3, ty: 'whoosh', v: 0.9 }, { t: ST[3] + 8.7, ty: 'ding', v: 0.85 }, { t: ST[3] + 10.8, ty: 'coin', v: 0.9 }, { t: ST[3] + 14.3, ty: 'pop', v: 0.7 }, { t: ST[3] + 15.3, ty: 'pop', v: 0.7 },
+  { t: ST[4] - 0.3, ty: 'whoosh', v: 0.9 }, { t: ST[4] + 2.8, ty: 'click', v: 0.9 }, { t: ST[4] + 4.1, ty: 'click', v: 0.9 }, { t: ST[4] + 5.5, ty: 'click', v: 0.9 }, { t: ST[4] + 7.5, ty: 'ding', v: 0.95 }
 ];
 
 /* ===== Player ===== */
