@@ -10,6 +10,7 @@
 |---|---|---|---|
 | **01** | **Como o Cartão de Crédito Lucra Bilhões Com Quem Paga o Mínimo** | `1:21` | [MP4 (1080×1920)](./episodios/01-cartao-de-credito/cartao-de-credito-explicado.mp4) · [Player HTML](./episodios/01-cartao-de-credito/cartao-credito-explicado.html) · [Roteiro, Legenda & Hashtags](./episodios/01-cartao-de-credito/roteiro-e-legenda.md) |
 | **02** | **O Que Muda no Pix Contra Golpes (Novas Regras do Banco Central)** | `1:18` | [MP4 (1080×1920)](./episodios/02-pix-contra-golpes/pix-contra-golpes-explicado.mp4) · [Player HTML](./episodios/02-pix-contra-golpes/pix-contra-golpes-explicado.html) · [Roteiro, Legenda & Hashtags](./episodios/02-pix-contra-golpes/roteiro-e-legenda.md) |
+| **03** | **Como o Ar-Condicionado Inverter Economiza Até 40% na Conta de Luz** | `1:24` | [MP4 (1080×1920)](./episodios/03-ar-condicionado-inverter/ar-condicionado-inverter-explicado.mp4) · [Player HTML](./episodios/03-ar-condicionado-inverter/ar-condicionado-inverter-explicado.html) · [Roteiro, Legenda & Hashtags](./episodios/03-ar-condicionado-inverter/roteiro-e-legenda.md) |
 
 👉 Veja os próximos 5 temas validados na gringa em **[IDEIAS-VIRAIS.md](./IDEIAS-VIRAIS.md)**.
 
