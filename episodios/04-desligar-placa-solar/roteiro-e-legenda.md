@@ -1,8 +1,8 @@
 # Episódio 04 — A Empresa de Luz Pode Desligar Sua Placa Solar? (ANEEL · CP 044/2026)
 
 - **Formato:** `1080 × 1920` (9:16 · 30 fps · H.264 Main `yuv420p` + AAC-LC `44,1 kHz` estéreo `-14 LUFS`, 100% voz limpa sem SFX sintéticos)
-- **Duração:** `1:25` (`85,3 s` · 254 palavras)
-- **Estilo:** Flat Vector Editorial Claro (`@koisasdavidah7`) · Voz `pt-BR-FranciscaNeural` (`+12%`)
+- **Duração:** `1:25` (`85,1 s` · 254 palavras)
+- **Estilo:** Flat Vector Editorial Claro (`@koisasdavidah7`) com abertura em vista aérea (drone) · Voz original `pt-BR-AntonioNeural` (`+20%`)
 - **Arquivos:** [`desligar-placa-solar-explicado.mp4`](./desligar-placa-solar-explicado.mp4) · [`desligar-placa-solar-explicado.html`](./desligar-placa-solar-explicado.html) · [`voz.mp3`](./voz.mp3) · [`words.json`](./words.json)
 
 ---
